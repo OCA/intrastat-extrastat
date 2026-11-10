@@ -4,7 +4,7 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: Odoo Server 14.0\n"
+"Project-Id-Version: Odoo Server 18.0\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-02-25 15:39+0000\n"
 "PO-Revision-Date: 2025-02-25 15:39+0000\n"
@@ -16,51 +16,36 @@ msgstr ""
 "Plural-Forms: \n"
 
 #. module: intrastat_product_hs_code_report_line
-#: model_terms:ir.ui.view,arch_db:intrastat_product_hs_code_report_line.custom_account_fiscal_position_view_form
+#: model_terms:ir.ui.view,arch_db:intrastat_product_hs_code_report_line.view_account_position_form
 msgid "Configuration"
-msgstr ""
-
-#. module: intrastat_product_hs_code_report_line
-#: model_terms:ir.ui.view,arch_db:intrastat_product_hs_code_report_line.report_invoice_document_inherit
-msgid "Country"
-msgstr "Pays"
+msgstr "Configuration"
 
 #. module: intrastat_product_hs_code_report_line
 #: model:ir.model.fields,field_description:intrastat_product_hs_code_report_line.field_account_fiscal_position__display_hscode
-msgid "Display Hscode"
-msgstr ""
+msgid "Display HS Code"
+msgstr "Afficher le code SH"
 
 #. module: intrastat_product_hs_code_report_line
-#: model:ir.model.fields,field_description:intrastat_product_hs_code_report_line.field_account_fiscal_position__display_name
-msgid "Display Name"
-msgstr ""
+#: model:ir.model.fields,help:intrastat_product_hs_code_report_line.field_account_fiscal_position__display_hscode
+msgid "Display HS Code on invoices"
+msgstr "Afficher le code SH sur les factures"
 
 #. module: intrastat_product_hs_code_report_line
 #: model:ir.model,name:intrastat_product_hs_code_report_line.model_account_fiscal_position
 msgid "Fiscal Position"
-msgstr ""
+msgstr "Position fiscale"
 
 #. module: intrastat_product_hs_code_report_line
 #: model_terms:ir.ui.view,arch_db:intrastat_product_hs_code_report_line.report_invoice_document_inherit
 msgid "HS Code"
-msgstr ""
+msgstr "Code SH"
 
 #. module: intrastat_product_hs_code_report_line
-#: model:ir.model.fields,field_description:intrastat_product_hs_code_report_line.field_account_fiscal_position__id
-msgid "ID"
-msgstr ""
-
-#. module: intrastat_product_hs_code_report_line
-#: model_terms:ir.ui.view,arch_db:intrastat_product_hs_code_report_line.custom_account_fiscal_position_view_form
+#: model_terms:ir.ui.view,arch_db:intrastat_product_hs_code_report_line.view_account_position_form
 msgid "Invoice"
-msgstr ""
+msgstr "Facture"
 
 #. module: intrastat_product_hs_code_report_line
-#: model:ir.model.fields,field_description:intrastat_product_hs_code_report_line.field_account_fiscal_position____last_update
-msgid "Last Modified on"
-msgstr ""
-
-#. module: intrastat_product_hs_code_report_line
-#: model:ir.model.fields,help:intrastat_product_hs_code_report_line.field_account_fiscal_position__display_hscode
-msgid "display hs_code field on invoices"
-msgstr "afficher le champ hs_code sur les factures"
+#: model_terms:ir.ui.view,arch_db:intrastat_product_hs_code_report_line.report_invoice_document_inherit
+msgid "Origin Country"
+msgstr "Pays d'origine"

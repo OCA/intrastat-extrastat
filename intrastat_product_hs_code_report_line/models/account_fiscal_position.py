@@ -7,4 +7,7 @@ from odoo import fields, models
 class AccountFiscalPosition(models.Model):
     _inherit = "account.fiscal.position"
 
-    display_hscode = fields.Boolean(help="display hs_code field on invoices")
+    display_hscode = fields.Boolean(
+        string="Display HS Code",
+        help="Display HS Code on invoices",
+    )

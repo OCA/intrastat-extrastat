@@ -8,5 +8,9 @@ class ProductTemplate(models.Model):
     _inherit = "product.template"
 
     # IMPORTANT: Overwrites two Odoo standard fields
-    hs_code = fields.Char(related="hs_code_id.hs_code", store=True)
-    country_of_origin = fields.Many2one(related="origin_country_id", store=True)
+    hs_code = fields.Char(
+        related="hs_code_id.hs_code", store=True, compute=None, inverse=None
+    )
+    country_of_origin = fields.Many2one(
+        related="origin_country_id", store=True, compute=None, inverse=None
+    )

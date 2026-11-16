@@ -10,3 +10,7 @@ Since Odoo v16, the *stock_delivery* module also adds a many2one field
 *origin_country_id* of the OCA module *product_harmonized_system*. This
 module also hides the *country_of_origin* field added by the *stock_delivery*
 module.
+
+Since Odoo v20, both fields are also stored on the product variants and
+shown in their form and list views: this module hides them there too, and
+the variant values follow the template ones.

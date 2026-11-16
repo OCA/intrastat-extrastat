@@ -21,6 +21,9 @@ class TestProductTemplateFields(BaseCommon):
         )
 
         cls.Product = cls.product_tmpl.product_variant_id
+        cls.HS2 = cls.env["hs.code"].create(
+            {"local_code": "87654321", "description": "Other"}
+        )
 
     def test_product_template_field_values(self):
         """Verifies that custom fields overwrite Odoo fields"""
@@ -34,3 +37,10 @@ class TestProductTemplateFields(BaseCommon):
             self.country,
             "The country of origin did not overwrite the original value as expected.",
         )
+
+    def test_product_variant_field_values(self):
+        """The variant fields, used by the documents, follow the template"""
+        self.assertEqual(self.Product.hs_code, self.HS1.hs_code)
+        self.assertEqual(self.Product.country_of_origin, self.country)
+        self.product_tmpl.sudo().hs_code_id = self.HS2
+        self.assertEqual(self.Product.hs_code, self.HS2.hs_code)

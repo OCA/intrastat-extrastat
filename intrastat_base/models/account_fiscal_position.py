@@ -34,7 +34,7 @@ class AccountFiscalPosition(models.Model):
                 raise ValidationError(
                     self.env._(
                         "The fiscal position '%s' has intrastat set to B2B, "
-                        "so the option 'VAT Required' must be enabled.",
+                        "so the option 'Tax ID required' must be enabled.",
                         position.display_name,
                     )
                 )
@@ -42,7 +42,7 @@ class AccountFiscalPosition(models.Model):
                 raise ValidationError(
                     self.env._(
                         "The fiscal position '%s' has intrastat set to B2C, "
-                        "so the option 'VAT Required' mustn't be enabled.",
+                        "so the option 'Tax ID required' mustn't be enabled.",
                         position.display_name,
                     )
                 )

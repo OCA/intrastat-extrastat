@@ -85,6 +85,38 @@ class TestIntrastatBase(IntrastatCommon):
                 }
             )
 
+    def test_fiscal_position_vat_required(self):
+        positions = self.env["account.fiscal.position"].create(
+            [
+                {"name": "TestB2B", "intrastat": "b2b"},
+                {"name": "TestB2C", "intrastat": "b2c", "auto_apply": True},
+                {"name": "TestNo"},
+            ]
+        )
+        self.assertEqual(positions.mapped("intrastat"), ["b2b", "b2c", "no"])
+        self.assertEqual(positions.mapped("vat_required"), [True, False, False])
+        positions[0].intrastat = "b2c"
+        self.assertFalse(positions[0].vat_required)
+
+    def test_intrastat_type(self):
+        goods = self.env["product.product"].create({"name": "Goods", "type": "consu"})
+        combo = self.env["product.combo"].create(
+            {
+                "name": "Combo",
+                "combo_item_ids": [Command.create({"product_id": goods.id})],
+            }
+        )
+        for vals, expected in (
+            ({"type": "consu"}, "product"),
+            ({"type": "service"}, "service"),
+            ({"type": "combo", "combo_ids": [Command.set(combo.ids)]}, "product"),
+        ):
+            with self.subTest(type=vals["type"]):
+                product = self.env["product.template"].create(dict(vals, name="Test"))
+                self.assertEqual(product.intrastat_type, expected)
+        goods.type = "service"
+        self.assertEqual(product.intrastat_type, "service")
+
     @patch.object(
         AccountChartTemplate, "_get_chart_template_mapping", _get_chart_template_mapping
     )

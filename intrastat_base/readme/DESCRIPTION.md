@@ -9,3 +9,9 @@ as:
   de Biens* (DEB) for France
 - *l10n_be_intrastat_product*: the module for the Intrastat Declaration
   for Belgium.
+
+Since Odoo 20.0, the offline VAT number validation is part of the *base*
+module, so this module no longer depends on *base_vat*. The VIES
+validation is now provided by the optional *l10n_eu_account_vies* module,
+which is installed when *Verify VAT Numbers* is enabled in the
+*Invoicing* settings.

@@ -9,3 +9,5 @@
   > - João Marques
   > - Víctor Martínez
   > - Juan Carlos Oñate
+
+- Jasmin Solanki \<<jasmin.solanki@forgeflow.com>\>

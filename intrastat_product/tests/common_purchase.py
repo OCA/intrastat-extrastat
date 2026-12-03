@@ -73,9 +73,11 @@ class IntrastatPurchaseCommon(IntrastatProductCommon):
         purchase_new.onchange_partner_id()
         purchase_vals = purchase_new._convert_to_write(purchase_new._cache)
         cls.purchase = cls.purchase_obj.create(purchase_vals)
-        with Form(cls.purchase) as purchase_form:
-            with purchase_form.order_line.new() as line:
-                line.product_id = cls.product_c3po.product_variant_ids[0]
-                line.product_qty = 3.0
-                # Price should not be void - if no purchase pricelist
-                line.price_unit = 150.0
+        with (
+            Form(cls.purchase) as purchase_form,
+            purchase_form.order_line.new() as line,
+        ):
+            line.product_id = cls.product_c3po.product_variant_ids[0]
+            line.product_qty = 3.0
+            # Price should not be void - if no purchase pricelist
+            line.price_unit = 150.0

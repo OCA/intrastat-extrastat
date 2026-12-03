@@ -31,7 +31,7 @@ class IntrastatProductDeclaration(models.Model):
     _name = "intrastat.product.declaration"
     _description = "Intrastat Product Declaration"
     _rec_name = "year_month"
-    _inherit = ["mail.thread", "mail.activity.mixin"]
+    _inherit = ("mail.thread", "mail.activity.mixin")
     _order = "year_month desc, declaration_type, revision"
 
     _date_uniq = models.Constraint(
@@ -52,7 +52,6 @@ class IntrastatProductDeclaration(models.Model):
 
     company_id = fields.Many2one(
         comodel_name="res.company",
-        string="Company",
         required=True,
         default=lambda self: self.env.company,
     )
@@ -148,7 +147,7 @@ class IntrastatProductDeclaration(models.Model):
     )
     xml_attachment_id = fields.Many2one("ir.attachment", string="XML Attachment")
     xml_attachment_datas = fields.Binary(
-        related="xml_attachment_id.datas", string="XML Export"
+        related="xml_attachment_id.raw", string="XML Export"
     )
     xml_attachment_name = fields.Char(
         related="xml_attachment_id.name", string="XML Filename"
@@ -185,7 +184,7 @@ class IntrastatProductDeclaration(models.Model):
     def _compute_year_month(self):
         for this in self:
             if this.year and this.month:
-                this.year_month = "-".join([this.year, this.month])
+                this.year_month = f"{this.year}-{this.month}"
 
     @api.depends("company_id", "year", "month")
     def _compute_declaration_type(self):
@@ -291,11 +290,12 @@ class IntrastatProductDeclaration(models.Model):
             )
             rec.display_name = name
 
-    def copy(self, default=None):
-        self.ensure_one()
-        default = default or {}
-        default["revision"] = self.revision + 1
-        return super().copy(default)
+    def copy_data(self, default=None):
+        vals_list = super().copy_data(default=default)
+        if not default or "revision" not in default:
+            for decl, vals in zip(self, vals_list, strict=True):
+                vals["revision"] = decl.revision + 1
+        return vals_list
 
     def _account_config_warning(self, msg):
         action = self.env.ref("account.action_account_config")
@@ -469,9 +469,8 @@ class IntrastatProductDeclaration(models.Model):
             po_line = self.env["purchase.order.line"].search(
                 Domain("invoice_lines", "in", inv_line.id), limit=1
             )
-            if po_line:
-                if po_line.move_ids:
-                    region = po_line.move_ids[0].location_dest_id.get_intrastat_region()
+            if po_line.move_ids:
+                region = po_line.move_ids[0].location_dest_id.get_intrastat_region()
         elif move_type in ("out_invoice", "out_refund"):
             so_line = self.env["sale.order.line"].search(
                 Domain("invoice_lines", "in", inv_line.id), limit=1
@@ -479,9 +478,8 @@ class IntrastatProductDeclaration(models.Model):
             if so_line:
                 so = so_line.order_id
                 region = so.warehouse_id.region_id
-        if not region:
-            if self.company_id.intrastat_region_id:
-                region = self.company_id.intrastat_region_id
+        if not region and self.company_id.intrastat_region_id:
+            region = self.company_id.intrastat_region_id
         return region
 
     def _get_transport(self, inv_line, notedict):
@@ -618,13 +616,10 @@ class IntrastatProductDeclaration(models.Model):
         return domain
 
     def _is_product(self, invoice_line):
-        if (
+        return bool(
             invoice_line.product_id
             and invoice_line.product_id.intrastat_type == "product"
-        ):
-            return True
-        else:
-            return False
+        )
 
     def _gather_invoices_init(self, notedict):
         """placeholder for localization modules"""
@@ -1067,9 +1062,7 @@ class IntrastatProductComputationLine(models.Model):
     )
     declaration_type = fields.Selection(related="parent_id.declaration_type")
     reporting_level = fields.Selection(related="parent_id.reporting_level")
-    invoice_line_id = fields.Many2one(
-        "account.move.line", string="Invoice Line", readonly=True
-    )
+    invoice_line_id = fields.Many2one("account.move.line", readonly=True)
     invoice_id = fields.Many2one(
         "account.move", related="invoice_line_id.move_id", string="Invoice"
     )
@@ -1077,11 +1070,10 @@ class IntrastatProductComputationLine(models.Model):
     # number (via onchange) when you create a computation line manually
     partner_id = fields.Many2one(
         "res.partner",
-        string="Partner",
         domain=[("parent_id", "=", False)],
     )
     declaration_line_id = fields.Many2one(
-        "intrastat.product.declaration.line", string="Declaration Line", readonly=True
+        "intrastat.product.declaration.line", readonly=True
     )
     src_dest_country_id = fields.Many2one(
         "res.country",
@@ -1109,7 +1101,7 @@ class IntrastatProductComputationLine(models.Model):
     weight = fields.Float(digits="Stock Weight", help="Net weight in Kg")
     suppl_unit_qty = fields.Float(
         string="Suppl. Unit Qty",
-        digits="Product Unit of Measure",
+        digits="Product Unit",
         help="Supplementary Units Quantity",
     )
     amount_company_currency = fields.Monetary(
@@ -1162,7 +1154,7 @@ class IntrastatProductComputationLine(models.Model):
     )
 
     # extended declaration
-    incoterm_id = fields.Many2one("account.incoterms", string="Incoterm")
+    incoterm_id = fields.Many2one("account.incoterms")
     transport_id = fields.Many2one("intrastat.transport_mode", string="Transport Mode")
 
     @api.depends("region_id")
@@ -1339,5 +1331,5 @@ class IntrastatProductDeclarationLine(models.Model):
     )
     vat = fields.Char(string="VAT Number")
     # extended declaration
-    incoterm_id = fields.Many2one("account.incoterms", string="Incoterm")
+    incoterm_id = fields.Many2one("account.incoterms")
     transport_id = fields.Many2one("intrastat.transport_mode", string="Transport Mode")

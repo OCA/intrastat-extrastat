@@ -7,7 +7,7 @@
 
 {
     "name": "Intrastat Product",
-    "version": "19.0.1.0.0",
+    "version": "20.0.1.0.0",
     "category": "Intrastat",
     "license": "AGPL-3",
     "summary": "Base module for Intrastat Product",
@@ -23,8 +23,8 @@
     ],
     "excludes": ["account_intrastat"],
     "data": [
+        "security/ir.access.csv",
         "security/intrastat_security.xml",
-        "security/ir.model.access.csv",
         "report/report.xml",
         "views/hs_code.xml",
         "views/intrastat_region.xml",

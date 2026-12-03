@@ -65,7 +65,7 @@
                             <field
                                 name="xml_attachment_datas"
                                 filename="xml_attachment_name"
-                                invisible="context.get('generic_intrastat_product_declaration')"
+                                invisible="context.get('generic_intrastat_product_declaration') or not xml_attachment_id"
                             />
                             <field name="xml_attachment_name" invisible="1" />
                             <field name="xml_attachment_id" invisible="1" />

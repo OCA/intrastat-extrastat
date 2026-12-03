@@ -197,21 +197,17 @@ class IntrastatProductCommon(IntrastatCommon):
         ]
         # Iterate on each row beginning on third one (two headers)
         for sheet, lines, line_fields in to_test:
-            i = 0
-            for row in sheet.iter_rows(min_row=4, max_row=sheet.max_row):
+            for i, row in enumerate(sheet.iter_rows(min_row=4, max_row=sheet.max_row)):
                 line = lines[i]
-                j = 0
-                dict_compare = dict()
-                for line_field in line_fields:
+                dict_compare = {}
+                for j, line_field in enumerate(line_fields):
                     column_spec = template.get(line_field)
                     dict_compare.update(
                         {row[j].value: column_spec.get("line").get("value")}
                     )
-                    j += 1
                 for key, value in dict_compare.items():
                     value_eval = self.xls_declaration._eval(value, {"line": line})
                     self.assertEqual(key, value_eval)
-                i += 1
 
     @classmethod
     def _create_region(cls, vals=None):

@@ -3,6 +3,7 @@
 # License AGPL-3.0 or later (http://www.gnu.org/licenses/agpl).
 from psycopg2 import IntegrityError
 
+from odoo import Command
 from odoo.exceptions import UserError, ValidationError
 from odoo.tests import Form
 from odoo.tests.common import TransactionCase
@@ -68,13 +69,18 @@ class TestIntrastatProduct(IntrastatProductCommon):
 
     def test_copy(self):
         """
-        When copying declaration, the new one has an incremented revision
-        value.
+        When copying declarations, the new ones have an incremented revision
+        value, unless a revision is given explicitly.
         """
-        vals = {"declaration_type": "dispatches"}
-        self._create_declaration(vals)
-        decl_copy = self.declaration.copy()
-        self.assertEqual(self.declaration.revision + 1, decl_copy.revision)
+        decls = self.declaration_obj
+        for month in ("01", "02"):
+            self._create_declaration(
+                {"declaration_type": "dispatches", "year": "2024", "month": month}
+            )
+            decls |= self.declaration
+        decl_copies = decls.copy()
+        self.assertEqual(decl_copies.mapped("revision"), [2, 2])
+        self.assertEqual(decls[0].copy({"revision": 5}).revision, 5)
 
     def test_declaration_manual_lines(self):
         vals = {"declaration_type": "dispatches", "reporting_level": "extended"}
@@ -128,7 +134,7 @@ class TestIntrastatProduct(IntrastatProductCommon):
         self.demo_company.country_id = False
         with self.assertRaises(ValidationError):
             self._create_declaration()
-            self.declaration.flush()
+            self.declaration.flush_recordset()
 
     def test_declaration_no_vat(self):
         self.demo_company.partner_id.vat = False
@@ -175,6 +181,20 @@ class TestIntrastatProduct(IntrastatProductCommon):
     def test_invoice_report_with_intrastat_lines(self):
         self.invoice.compute_intrastat_lines()
         self._test_invoice_report(2)
+
+    def test_invoice_report_service_with_hs_code(self):
+        service = self.env["product.product"].create(
+            {
+                "name": "Test service",
+                "type": "service",
+                "hs_code_id": self.product.hs_code_id.id,
+                "origin_country_id": self.env.ref("base.de").id,
+            }
+        )
+        self.invoice.invoice_line_ids = [
+            Command.create({"product_id": service.id, "price_unit": 10.0})
+        ]
+        self._test_invoice_report(2.5)
 
 
 class TestIntrastatProductCase(TestIntrastatProduct, TransactionCase):

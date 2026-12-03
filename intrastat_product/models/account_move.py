@@ -81,7 +81,7 @@ class AccountMove(models.Model):
     def _get_intrastat_line_vals(self, line):
         vals = {}
         decl_model = self.env["intrastat.product.declaration"]
-        notedict, key2label = decl_model._prepare_notedict()
+        notedict = decl_model._prepare_notedict()[0]
         if decl_model._is_product(line):
             hs_code = line.product_id.get_hs_code_recursively()
             if not hs_code:
@@ -123,9 +123,14 @@ class AccountMove(models.Model):
         product and sum weight.
         """
         res = {}
+        decl_model = self.env["intrastat.product.declaration"]
         for line in (
             self.invoice_line_ids.filtered(
-                lambda x: x.product_id.hs_code_id and x.product_id.origin_country_id
+                lambda x: (
+                    decl_model._is_product(x)
+                    and x.product_id.hs_code_id
+                    and x.product_id.origin_country_id
+                )
             )
             if not self.intrastat_line_ids
             else self.intrastat_line_ids
@@ -170,7 +175,6 @@ class AccountMoveIntrastatLine(models.Model):
     )
     invoice_line_id = fields.Many2one(
         comodel_name="account.move.line",
-        string="Invoice Line",
         ondelete="cascade",
         required=True,
     )
@@ -198,13 +202,3 @@ class AccountMoveIntrastatLine(models.Model):
         string="Country of Origin of the Product",
         help="Country of origin of the product i.e. product 'made in ____'.",
     )
-
-    @api.onchange("invoice_line_id")
-    def _onchange_move_id(self):
-        moves = self.mapped("move_id")
-        dom = [
-            ("display_type", "=", "product"),
-            ("id", "in", moves.mapped("invoice_line_ids").ids),
-            ("id", "not in", moves.mapped("intrastat_line_ids.invoice_line_id").ids),
-        ]
-        return {"domain": {"invoice_line_id": dom}}

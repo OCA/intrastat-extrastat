@@ -11,5 +11,5 @@ products with variable weight).
 
 It is possible to allow encoding the intrastat transaction details on
 the purchase/sale invoice via the
-"intrastat_product.group_invoice_intrastat_transaction_detail" usability
+"intrastat_product.group_invoice_intrastat_transaction_details" usability
 group.

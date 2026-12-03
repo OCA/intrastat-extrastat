@@ -1,0 +1,1 @@
+odoo-addon-intrastat_base @ git+https://github.com/OCA/intrastat-extrastat@refs/pull/366/head#subdirectory=intrastat_base

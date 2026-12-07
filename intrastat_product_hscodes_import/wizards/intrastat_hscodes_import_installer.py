@@ -1,8 +1,9 @@
 import os
+import warnings
 
 from openpyxl import load_workbook
 
-from odoo import fields, models, tools
+from odoo import api, fields, models, tools
 from odoo.exceptions import MissingError, UserError
 from odoo.fields import Domain
 
@@ -23,14 +24,19 @@ class IntrastatNomenclatureCodesImportInstaller(models.TransientModel):
     _name = "intrastat.hscodes.import.installer"
     _description = "Intrastat Nomenclature Import Installer"
 
-    language_id = fields.Many2one("res.lang", string="Language")
+    language_id = fields.Many2one("res.lang")
 
-    @tools.ormcache("name")
+    @api.ormcache("name")
     def _get_intrastat_unit(self, name):
         return self.env["intrastat.unit"].search(Domain("name", "=", name), limit=1).id
 
     def _read_excel_sheet(self, file_path, sheet_index=0):
-        workbook = load_workbook(filename=file_path)
+        with warnings.catch_warnings():
+            # the EU nomenclature files have no default style
+            warnings.filterwarnings(
+                "ignore", "Workbook contains no default style", UserWarning
+            )
+            workbook = load_workbook(filename=file_path)
         sheet = workbook.active
         header = [
             cell.value.strip() for cell in next(sheet.iter_rows(min_row=1, max_row=1))
@@ -63,27 +69,30 @@ class IntrastatNomenclatureCodesImportInstaller(models.TransientModel):
         )
         codes_sheet, codes_header = self._read_excel_sheet(codes_path)
         goods_code_index = codes_header.index("Goods code")
-        vals_list = []
-        seen_codes = set()
+        vals_by_code = {}
         for row in codes_sheet.iter_rows(min_row=2, values_only=True):
             raw_code = str(row[goods_code_index]).strip().replace(" ", "")
             code_value = raw_code[:8]
-            existing = code_obj.search(Domain("local_code", "=", code_value), limit=1)
-            if existing:
+            if not code_value.isdigit():
                 continue
-            if not code_value or not code_value.isdigit():
-                continue
-            if code_value in seen_codes:
-                continue
-            seen_codes.add(code_value)
-            vals = {"local_code": code_value}
-            if raw_code in uom_map:
+            vals = vals_by_code.setdefault(code_value, {"local_code": code_value})
+            if raw_code in uom_map and "intrastat_unit_id" not in vals:
                 iu = uom_map[raw_code]
                 iu_unit_id = self._get_mapped_uom_id(iu)
                 if not iu_unit_id:
                     raise UserError(self.env._("Unit not found: '%s'", iu))
                 vals["intrastat_unit_id"] = iu_unit_id
-            vals_list.append(vals)
+        existing_codes = code_obj.search(Domain("local_code", "in", list(vals_by_code)))
+        for existing_code in existing_codes:
+            self._update_existing_code(
+                existing_code, vals_by_code[existing_code.local_code]
+            )
+        existing_values = set(existing_codes.mapped("local_code"))
+        vals_list = [
+            vals
+            for code_value, vals in vals_by_code.items()
+            if code_value not in existing_values
+        ]
         if vals_list:
             code_obj.create(vals_list)
         return code_obj
@@ -121,21 +130,22 @@ class IntrastatNomenclatureCodesImportInstaller(models.TransientModel):
         last_indent = 0
         prev_description = ""
         for row in sheet.iter_rows(min_row=2, values_only=True):
-            raw_code = row[goods_code_index]
-            code_value = str(raw_code).strip().replace(" ", "")[:8]
-            code_id = code_map.get(code_value)
-            if not code_id:
-                continue
-            description = row[description_index].strip()
+            raw_code = str(row[goods_code_index]).strip().replace(" ", "")
+            # "|" marks a non-breaking space in the CN nomenclature files
+            description = row[description_index].replace("|", " ").strip()
             indent_raw = row[indent_index] or ""
             indent = indent_raw.strip().count("-")
             if indent > last_indent:
                 stack.append(prev_description)
             elif indent < last_indent:
                 stack = stack[:indent]
-            full_description = " > ".join(stack + [description])
             prev_description = description
             last_indent = indent
+            code_id = code_map.get(raw_code[:8])
+            # digits 9-10 are TARIC subdivisions of the 8-digit CN code
+            if not code_id or raw_code[8:10] != "00":
+                continue
+            full_description = " > ".join(stack + [description])
             code_obj.browse(code_id).with_context(lang=self.language_id.code).write(
                 {"description": full_description}
             )

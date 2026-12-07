@@ -1,9 +1,10 @@
 [project]
 name = "odoo-addons-oca-intrastat-extrastat"
-version = "20.0.20261207.0"
+version = "20.0.20261207.1"
 dependencies = [
     "odoo-addon-intrastat_base==20.0.*",
     "odoo-addon-product_harmonized_system==20.0.*",
+    "odoo-addon-product_harmonized_system_stock==20.0.*",
 ]
 classifiers=[
     "Programming Language :: Python",

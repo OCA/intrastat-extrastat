@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<odoo>
+    <record id="group_invoice_intrastat_transaction_details" model="res.groups">
+        <field name="name">Invoice Intrastat Transaction Details</field>
+        <field
+            name="comment"
+        >Allow to encode Intrastat Transaction Details on Invoices</field>
+    </record>
+</odoo>

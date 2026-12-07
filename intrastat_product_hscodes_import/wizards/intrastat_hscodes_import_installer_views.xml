@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8" ?>
+<?xml version="1.0" encoding="UTF-8" ?>
 <odoo>
     <record id="intrastat_hscodes_import_installer_view_form" model="ir.ui.view">
         <field name="name">intrastat.hscodes.import.installer.view</field>
@@ -42,7 +42,7 @@
 
     <record id="intrastat_installer_todo" model="ir.actions.todo">
         <field name="action_id" ref="intrastat_hscodes_import_installer_action" />
-        <field name="sequence">10</field>
+        <field name="sequence" eval="10" />
     </record>
 
     <menuitem

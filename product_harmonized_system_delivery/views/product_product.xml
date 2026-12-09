@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!-- Copyright 2026 ForgeFlow S.L. (https://www.forgeflow.com)
+     License AGPL-3.0 or later (http://www.gnu.org/licenses/agpl). -->
+<odoo>
+    <!-- Since 20.0 the native fields are also shown on the variants -->
+    <record id="product_product_hs_code" model="ir.ui.view">
+        <field name="name">hide_native_hs_code_field.product.product.form</field>
+        <field name="model">product.product</field>
+        <field name="inherit_id" ref="stock_delivery.product_product_hs_code" />
+        <field name="arch" type="xml">
+            <!-- The variant ones: the form also has the template ones -->
+            <xpath
+                expr="//group[@name='group_lots_and_weight']/field[@name='hs_code'][last()]"
+                position="attributes"
+            >
+                <attribute name="invisible">1</attribute>
+            </xpath>
+            <xpath
+                expr="//group[@name='group_lots_and_weight']/field[@name='country_of_origin'][last()]"
+                position="attributes"
+            >
+                <attribute name="invisible">1</attribute>
+            </xpath>
+        </field>
+    </record>
+    <record id="product_product_hs_code_list" model="ir.ui.view">
+        <field name="name">hide_native_hs_code_field.product.product.list</field>
+        <field name="model">product.product</field>
+        <field name="inherit_id" ref="stock_delivery.product_product_hs_code_list" />
+        <field name="arch" type="xml">
+            <field name="hs_code" position="attributes">
+                <attribute name="column_invisible">1</attribute>
+            </field>
+            <field name="country_of_origin" position="attributes">
+                <attribute name="column_invisible">1</attribute>
+            </field>
+        </field>
+    </record>
+</odoo>

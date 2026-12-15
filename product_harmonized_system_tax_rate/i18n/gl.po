@@ -6,50 +6,59 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 18.0\n"
 "Report-Msgid-Bugs-To: \n"
-"Last-Translator: Automatically generated\n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: none\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Language: gl\n"
+"PO-Revision-Date: 2026-12-15 19:47+0000\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: product_harmonized_system_tax_rate
 #: model:ir.model.fields,field_description:product_harmonized_system_tax_rate.field_hs_code_tax_rate__origin_country_id
+#, fuzzy
 msgid "Country of Origin"
-msgstr ""
+msgstr "País de orixe"
 
 #. module: product_harmonized_system_tax_rate
 #: model:ir.model.fields,help:product_harmonized_system_tax_rate.field_hs_code_tax_rate__origin_country_id
+#, fuzzy
 msgid "Country of origin of the product i.e. product 'made in ____'."
-msgstr ""
+msgstr "País de orixe do produto, como por exemplo 'Feito en ____'."
 
 #. module: product_harmonized_system_tax_rate
 #: model:ir.model.fields,field_description:product_harmonized_system_tax_rate.field_hs_code_tax_rate__create_uid
+#, fuzzy
 msgid "Created by"
-msgstr ""
+msgstr "Creado por"
 
 #. module: product_harmonized_system_tax_rate
 #: model:ir.model.fields,field_description:product_harmonized_system_tax_rate.field_hs_code_tax_rate__create_date
+#, fuzzy
 msgid "Created on"
-msgstr ""
+msgstr "Creado o"
 
 #. module: product_harmonized_system_tax_rate
 #: model:ir.model.fields,field_description:product_harmonized_system_tax_rate.field_hs_code_tax_rate__display_name
+#, fuzzy
 msgid "Display Name"
-msgstr ""
+msgstr "Nome para mostrar"
 
 #. module: product_harmonized_system_tax_rate
 #: model_terms:ir.ui.view,arch_db:product_harmonized_system_tax_rate.hs_code_tax_rate_view_search
+#, fuzzy
 msgid "Group By"
-msgstr ""
+msgstr "Agrupar por"
 
 #. module: product_harmonized_system_tax_rate
 #: model:ir.model,name:product_harmonized_system_tax_rate.model_hs_code
 #: model:ir.model.fields,field_description:product_harmonized_system_tax_rate.field_hs_code_tax_rate__hs_code_id
 #: model_terms:ir.ui.view,arch_db:product_harmonized_system_tax_rate.hs_code_tax_rate_view_search
+#, fuzzy
 msgid "H.S. Code"
-msgstr ""
+msgstr "Código HS"
 
 #. module: product_harmonized_system_tax_rate
 #: model:ir.actions.act_window,name:product_harmonized_system_tax_rate.action_hs_code_tax_rate
@@ -58,77 +67,93 @@ msgstr ""
 #: model:ir.model.fields,field_description:product_harmonized_system_tax_rate.field_product_template__hs_code_tax_rate_str
 #: model:ir.ui.menu,name:product_harmonized_system_tax_rate.hs_code_tax_rate_menu
 #: model_terms:ir.ui.view,arch_db:product_harmonized_system_tax_rate.view_hs_code_tax_rate_form
+#, fuzzy
 msgid "H.S. Code Tax Rate"
-msgstr ""
+msgstr "Tipo impositivo do código H.S."
 
 #. module: product_harmonized_system_tax_rate
 #: model:ir.model.fields,field_description:product_harmonized_system_tax_rate.field_product_product__hs_code_tax_rate_id
 #: model:ir.model.fields,field_description:product_harmonized_system_tax_rate.field_product_template__hs_code_tax_rate_id
+#, fuzzy
 msgid "H.S. Code Tax Rate Id"
-msgstr ""
+msgstr "ID do tipo impositivo do código H.S."
 
 #. module: product_harmonized_system_tax_rate
 #: model:ir.model.constraint,message:product_harmonized_system_tax_rate.constraint_hs_code_tax_rate_hs_code_origin_country_uniq
+#, fuzzy
 msgid "H.S. Code/Country of Origin must be unique"
-msgstr ""
+msgstr "O código H.S./país de orixe debe ser único"
 
 #. module: product_harmonized_system_tax_rate
 #: model:ir.model.fields,help:product_harmonized_system_tax_rate.field_hs_code_tax_rate__hs_code_id
+#, fuzzy
 msgid ""
 "Harmonised System Code. Nomenclature is available from the World Customs "
 "Organisation, see http://www.wcoomd.org/."
 msgstr ""
+"Código do Sistema Harmonizado. A nomenclatura está dispoñible na World "
+"Customs Organisation, ver http://www.wcoomd.org/."
 
 #. module: product_harmonized_system_tax_rate
 #: model:ir.model.fields,field_description:product_harmonized_system_tax_rate.field_hs_code_tax_rate__id
+#, fuzzy
 msgid "ID"
-msgstr ""
+msgstr "ID"
 
 #. module: product_harmonized_system_tax_rate
 #: model:ir.model.fields,field_description:product_harmonized_system_tax_rate.field_hs_code_tax_rate__write_uid
+#, fuzzy
 msgid "Last Updated by"
-msgstr ""
+msgstr "Última actualización por"
 
 #. module: product_harmonized_system_tax_rate
 #: model:ir.model.fields,field_description:product_harmonized_system_tax_rate.field_hs_code_tax_rate__write_date
+#, fuzzy
 msgid "Last Updated on"
-msgstr ""
+msgstr "Última actualización o"
 
 #. module: product_harmonized_system_tax_rate
 #: model_terms:ir.ui.view,arch_db:product_harmonized_system_tax_rate.hs_code_tax_rate_view_search
+#, fuzzy
 msgid "Origin Country"
-msgstr ""
+msgstr "País de orixe"
 
 #. module: product_harmonized_system_tax_rate
 #: model:ir.model,name:product_harmonized_system_tax_rate.model_product_template
+#, fuzzy
 msgid "Product"
-msgstr ""
+msgstr "Produto"
 
 #. module: product_harmonized_system_tax_rate
 #: model_terms:ir.ui.view,arch_db:product_harmonized_system_tax_rate.hs_code_tax_rate_view_search
+#, fuzzy
 msgid "Search H.S. Code Tax Rates"
-msgstr ""
+msgstr "Buscar tipos impositivos de código H.S."
 
 #. module: product_harmonized_system_tax_rate
 #: model:ir.model.fields,field_description:product_harmonized_system_tax_rate.field_hs_code_tax_rate__tax_rate
 #: model:ir.model.fields,field_description:product_harmonized_system_tax_rate.field_product_product__hs_code_tax_rate
 #: model:ir.model.fields,field_description:product_harmonized_system_tax_rate.field_product_template__hs_code_tax_rate
+#, fuzzy
 msgid "Tax Rate %"
-msgstr ""
+msgstr "Tipo impositivo %"
 
 #. module: product_harmonized_system_tax_rate
 #: model:ir.model.fields,field_description:product_harmonized_system_tax_rate.field_hs_code__tax_rate_ids
+#, fuzzy
 msgid "Tax Rates"
-msgstr ""
+msgstr "Tipos impositivos"
 
 #. module: product_harmonized_system_tax_rate
 #: model:ir.model.fields,help:product_harmonized_system_tax_rate.field_hs_code_tax_rate__tax_rate
 #: model:ir.model.fields,help:product_harmonized_system_tax_rate.field_product_product__hs_code_tax_rate
 #: model:ir.model.fields,help:product_harmonized_system_tax_rate.field_product_template__hs_code_tax_rate
+#, fuzzy
 msgid "Tax rate percentage for this H.S. Code / Country of Origin."
-msgstr ""
+msgstr "Porcentaxe do tipo impositivo para este código H.S. / país de orixe."
 
 #. module: product_harmonized_system_tax_rate
 #: model_terms:ir.ui.view,arch_db:product_harmonized_system_tax_rate.view_hs_code_tax_rate_list
+#, fuzzy
 msgid "hs.code.tax.rate"
-msgstr ""
+msgstr "hs.code.tax.rate"

@@ -6,93 +6,115 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 18.0\n"
 "Report-Msgid-Bugs-To: \n"
-"Last-Translator: Automatically generated\n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: none\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Language: gl\n"
+"PO-Revision-Date: 2026-12-15 19:47+0000\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: product_harmonized_system
 #: model_terms:ir.ui.view,arch_db:product_harmonized_system.hs_code_view_form
+#, fuzzy
 msgid "<span class=\"o_stat_text\">Product Categs</span>"
-msgstr ""
+msgstr "<span class=\"o_stat_text\">Categorías de produto</span>"
 
 #. module: product_harmonized_system
 #: model_terms:ir.ui.view,arch_db:product_harmonized_system.hs_code_view_form
+#, fuzzy
 msgid "<span class=\"o_stat_text\">Products</span>"
-msgstr ""
+msgstr "<span class=\"o_stat_text\">Produtos</span>"
 
 #. module: product_harmonized_system
 #: model:ir.model.fields,field_description:product_harmonized_system.field_hs_code__active
+#, fuzzy
 msgid "Active"
-msgstr ""
+msgstr "Activo"
 
 #. module: product_harmonized_system
 #: model_terms:ir.ui.view,arch_db:product_harmonized_system.hs_code_view_form
 #: model_terms:ir.ui.view,arch_db:product_harmonized_system.hs_code_view_search
+#, fuzzy
 msgid "Archived"
-msgstr ""
+msgstr "Arquivado"
 
 #. module: product_harmonized_system
 #: model:hs.code,description:product_harmonized_system.84715000
+#, fuzzy
 msgid "Automatic data-processing machines (computers)"
-msgstr ""
+msgstr "Máquinas de procesamento automático de datos (ordenadores)"
 
 #. module: product_harmonized_system
 #: model:ir.model.fields,help:product_harmonized_system.field_hs_code__local_code
+#, fuzzy
 msgid ""
 "Code used for the national Import/Export declaration. The national code "
 "starts with the 6 digits of the H.S. and often has a few additional digits "
 "to extend the H.S. code."
 msgstr ""
+"Código utilizado para a declaración de importación/exportación. O código "
+"nacional comeza cos 6 díxitos do H.S. e a miúdo ten uns poucos díxitos "
+"adicionais para estender o código H.S."
 
 #. module: product_harmonized_system
 #: model:ir.model.fields,field_description:product_harmonized_system.field_product_product__origin_country_id
 #: model:ir.model.fields,field_description:product_harmonized_system.field_product_template__origin_country_id
 #: model_terms:ir.ui.view,arch_db:product_harmonized_system.product_template_search_view
+#, fuzzy
 msgid "Country of Origin"
-msgstr ""
+msgstr "País de orixe"
 
 #. module: product_harmonized_system
 #: model:ir.model.fields,help:product_harmonized_system.field_product_product__origin_country_id
 #: model:ir.model.fields,help:product_harmonized_system.field_product_template__origin_country_id
+#, fuzzy
 msgid "Country of origin of the product i.e. product 'made in ____'."
-msgstr ""
+msgstr "País de orixe do produto, como por exemplo 'Feito en ____'."
 
 #. module: product_harmonized_system
 #: model:ir.model.fields,field_description:product_harmonized_system.field_hs_code__create_uid
+#, fuzzy
 msgid "Created by"
-msgstr ""
+msgstr "Creado por"
 
 #. module: product_harmonized_system
 #: model:ir.model.fields,field_description:product_harmonized_system.field_hs_code__create_date
+#, fuzzy
 msgid "Created on"
-msgstr ""
+msgstr "Creado o"
 
 #. module: product_harmonized_system
 #: model:ir.model.fields,field_description:product_harmonized_system.field_hs_code__description
+#, fuzzy
 msgid "Description"
-msgstr ""
+msgstr "Descrición"
 
 #. module: product_harmonized_system
 #: model:ir.model.fields,field_description:product_harmonized_system.field_hs_code__long_description
+#, fuzzy
 msgid "Detailed Description"
-msgstr ""
+msgstr "Descrición detallada"
 
 #. module: product_harmonized_system
 #: model:ir.model.fields,help:product_harmonized_system.field_hs_code__long_description
+#, fuzzy
 msgid ""
 "Detailed text description of the H.S. Code. This can be, for example, the "
 "official description of this code as defined in the Harmonized System "
 "nomenclature."
 msgstr ""
+"Descrición textual detallada do código H.S. Pode ser, por exemplo, a "
+"descrición oficial deste código tal e como se define na nomenclatura do "
+"Sistema Harmonizado."
 
 #. module: product_harmonized_system
 #: model:ir.model.fields,field_description:product_harmonized_system.field_hs_code__display_name
+#, fuzzy
 msgid "Display Name"
-msgstr ""
+msgstr "Nome para mostrar"
 
 #. module: product_harmonized_system
 #: model:ir.model,name:product_harmonized_system.model_hs_code
@@ -101,110 +123,137 @@ msgstr ""
 #: model:ir.model.fields,field_description:product_harmonized_system.field_product_product__hs_code_id
 #: model:ir.model.fields,field_description:product_harmonized_system.field_product_template__hs_code_id
 #: model_terms:ir.ui.view,arch_db:product_harmonized_system.product_template_search_view
+#, fuzzy
 msgid "H.S. Code"
-msgstr ""
+msgstr "Código HS"
 
 #. module: product_harmonized_system
 #: model:ir.actions.act_window,name:product_harmonized_system.hs_code_action
+#, fuzzy
 msgid "H.S. Codes"
-msgstr ""
+msgstr "Códigos HS"
 
 #. module: product_harmonized_system
 #: model:ir.model.fields,help:product_harmonized_system.field_product_category__hs_code_id
+#, fuzzy
 msgid ""
 "Harmonised System Code. If this code is not set on the product itself, it "
 "will be read here, on the related product category."
 msgstr ""
+"Código do Sistema Harmonizado HS. Se o código non está estabelecido no "
+"propio produto, lerase aquí, na categoría de produto relacionada."
 
 #. module: product_harmonized_system
 #: model:ir.model.fields,help:product_harmonized_system.field_product_product__hs_code_id
 #: model:ir.model.fields,help:product_harmonized_system.field_product_template__hs_code_id
+#, fuzzy
 msgid ""
 "Harmonised System Code. Nomenclature is available from the World Customs "
 "Organisation, see http://www.wcoomd.org/. You can leave this field empty and"
 " configure the H.S. code on the product category."
 msgstr ""
+"Código do Sistema Harmonizado. A nomenclatura está dispoñible na World "
+"Customs Organisation, ver http://www.wcoomd.org/. Pode deixar este campo "
+"baleiro e configurar o código H.S. na categoría de produto.."
 
 #. module: product_harmonized_system
 #: model:ir.model.fields,help:product_harmonized_system.field_hs_code__hs_code
+#, fuzzy
 msgid ""
 "Harmonized System code (6 digits). Full list is available from the World "
 "Customs Organisation, see http://www.wcoomd.org"
 msgstr ""
+"Código do Sistema Harmonizado (6 díxitos). A lista completa está dispoñible "
+"na World Customs Organisation, ver http://www.wcoomd.org"
 
 #. module: product_harmonized_system
 #: model:ir.model.fields,field_description:product_harmonized_system.field_hs_code__id
+#, fuzzy
 msgid "ID"
-msgstr ""
+msgstr "ID"
 
 #. module: product_harmonized_system
 #: model_terms:ir.ui.view,arch_db:product_harmonized_system.product_category_form_view
+#, fuzzy
 msgid "Import/Export Properties"
-msgstr ""
+msgstr "Propiedades de importación/exportación"
 
 #. module: product_harmonized_system
 #: model:ir.model.fields,field_description:product_harmonized_system.field_hs_code__write_uid
+#, fuzzy
 msgid "Last Updated by"
-msgstr ""
+msgstr "Última actualización por"
 
 #. module: product_harmonized_system
 #: model:ir.model.fields,field_description:product_harmonized_system.field_hs_code__write_date
+#, fuzzy
 msgid "Last Updated on"
-msgstr ""
+msgstr "Última actualización o"
 
 #. module: product_harmonized_system
 #: model:ir.model.fields,field_description:product_harmonized_system.field_hs_code__local_code
+#, fuzzy
 msgid "Local Code"
-msgstr ""
+msgstr "Código local"
 
 #. module: product_harmonized_system
 #: model:hs.code,description:product_harmonized_system.85340090
+#, fuzzy
 msgid "Printed circuits"
-msgstr ""
+msgstr "Circuítos impresos"
 
 #. module: product_harmonized_system
 #: model:ir.model,name:product_harmonized_system.model_product_template
+#, fuzzy
 msgid "Product"
-msgstr ""
+msgstr "Produto"
 
 #. module: product_harmonized_system
 #: model:ir.model.fields,field_description:product_harmonized_system.field_hs_code__product_categ_count
+#, fuzzy
 msgid "Product Categ Count"
-msgstr ""
+msgstr "Número de categorías de produto"
 
 #. module: product_harmonized_system
 #: model:ir.actions.act_window,name:product_harmonized_system.product_categ_hs_code_action
 #: model:ir.model.fields,field_description:product_harmonized_system.field_hs_code__product_categ_ids
+#, fuzzy
 msgid "Product Categories"
-msgstr ""
+msgstr "Categorías de produto"
 
 #. module: product_harmonized_system
 #: model:ir.model,name:product_harmonized_system.model_product_category
+#, fuzzy
 msgid "Product Category"
-msgstr ""
+msgstr "Categoría de produto"
 
 #. module: product_harmonized_system
 #: model:ir.model.fields,field_description:product_harmonized_system.field_hs_code__product_tmpl_count
+#, fuzzy
 msgid "Product Tmpl Count"
-msgstr ""
+msgstr "Número de modelos de produto"
 
 #. module: product_harmonized_system
 #: model:ir.model,name:product_harmonized_system.model_product_product
+#, fuzzy
 msgid "Product Variant"
-msgstr ""
+msgstr "Variante de produto"
 
 #. module: product_harmonized_system
 #: model:ir.actions.act_window,name:product_harmonized_system.product_template_hs_code_action
 #: model:ir.model.fields,field_description:product_harmonized_system.field_hs_code__product_tmpl_ids
+#, fuzzy
 msgid "Products"
-msgstr ""
+msgstr "Produtos"
 
 #. module: product_harmonized_system
 #: model:ir.model.fields,help:product_harmonized_system.field_hs_code__description
+#, fuzzy
 msgid "Short text description of the H.S. Code"
-msgstr ""
+msgstr "Descrición textual curta do código H.S."
 
 #. module: product_harmonized_system
 #: model:hs.code,description:product_harmonized_system.84717050
+#, fuzzy
 msgid "Storage units"
-msgstr ""
+msgstr "Unidades de almacenamento"

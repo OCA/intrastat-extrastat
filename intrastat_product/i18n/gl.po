@@ -6,168 +6,218 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 18.0\n"
 "Report-Msgid-Bugs-To: \n"
-"Last-Translator: Automatically generated\n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: none\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Language: gl\n"
+"PO-Revision-Date: 2026-12-15 17:19+0000\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: intrastat_product
 #. odoo-python
 #: code:addons/intrastat_product/models/intrastat_product_declaration.py:0
+#, fuzzy
 msgid "%(invoice)s line %(line_nbr)s"
-msgstr ""
+msgstr "%(invoice)s liña %(line_nbr)s"
 
 #. module: intrastat_product
 #: model_terms:ir.ui.view,arch_db:intrastat_product.view_move_form
+#, fuzzy
 msgid ""
 "(Re)compute the intrastat transaction details from the product master data."
 msgstr ""
+"(Re)calcular os detalles da transacción intrastat a partir dos datos mestres "
+"do produto."
 
 #. module: intrastat_product
 #: model:ir.model.fields,help:intrastat_product.field_intrastat_product_declaration_line__product_origin_country_code
+#, fuzzy
 msgid ""
 "2 letters ISO code of the country of origin of the product except for the UK.\n"
 "Specify 'XI' for Northern Ireland and 'XU' for Great Britain.\n"
 "Specify 'QU' when the country is unknown.\n"
 msgstr ""
+"Código ISO de 2 letras do país de orixe do produto, agás para o Reino "
+"Unido.\n"
+"Especifique \"XI\" para Irlanda do Norte e \"XU\" para Gran Bretaña.\n"
+"Especifique \"QU\" cando o país sexa descoñecido.\n"
 
 #. module: intrastat_product
 #: model:ir.model.fields,help:intrastat_product.field_intrastat_product_computation_line__product_origin_country_code
+#, fuzzy
 msgid ""
 "2 letters ISO code of the country of origin of the product.\n"
 "Specify 'QU' when the country of origin is unknown.\n"
 msgstr ""
+"Código ISO de 2 letras do país de orixe do produto.\n"
+"Especifique 'QU' cando se descoñeza o país de orixe.\n"
 
 #. module: intrastat_product
 #: model:ir.model.fields,help:intrastat_product.field_intrastat_product_declaration_line__src_dest_country_code
+#, fuzzy
 msgid ""
 "2 letters ISO code of the country of origin/destination.\n"
 "Specify 'XI' for Northern Ireland and 'XU' for Great Britain."
 msgstr ""
+"Código ISO de 2 letras do país de orixe/destino.\n"
+"Especifique \"XI\" para Irlanda do Norte e \"XU\" para Gran Bretaña."
 
 #. module: intrastat_product
 #: model:ir.model.fields,help:intrastat_product.field_intrastat_product_computation_line__src_dest_country_code
+#, fuzzy
 msgid ""
 "2 letters code of the country of origin/destination.\n"
 "Specify 'XI' for Northern Ireland."
 msgstr ""
+"Código de 2 letras do país de orixe/destino.\n"
+"Especifique \"XI\" para Irlanda do Norte."
 
 #. module: intrastat_product
 #: model:ir.model.constraint,message:intrastat_product.constraint_intrastat_product_declaration_date_uniq
+#, fuzzy
 msgid ""
 "A declaration of the same type already exists for this month !\n"
 "You should update the existing declaration or change the revision number of this one."
 msgstr ""
+"Xa existe unha declaración do mesmo tipo para este mes!.\n"
+"Debe actualizar a declaración existente ou cambiar o número de revisión "
+"desta."
 
 #. module: intrastat_product
 #. odoo-python
 #: code:addons/intrastat_product/report/intrastat_product_report_xls.py:0
 #: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_computation_line__amount_accessory_cost_company_currency
 #: model_terms:ir.ui.view,arch_db:intrastat_product.view_res_config_settings
+#, fuzzy
 msgid "Accessory Costs"
-msgstr ""
+msgstr "Custos accesorios"
 
 #. module: intrastat_product
 #: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_declaration__action
+#, fuzzy
 msgid "Action"
-msgstr ""
+msgstr "Acción"
 
 #. module: intrastat_product
 #: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_declaration__message_needaction
+#, fuzzy
 msgid "Action Needed"
-msgstr ""
+msgstr "Acción necesaria"
 
 #. module: intrastat_product
 #: model:ir.model.fields,field_description:intrastat_product.field_intrastat_transaction__active
 #: model:ir.model.fields,field_description:intrastat_product.field_intrastat_unit__active
+#, fuzzy
 msgid "Active"
-msgstr ""
+msgstr "Activo"
 
 #. module: intrastat_product
 #: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_declaration__activity_ids
+#, fuzzy
 msgid "Activities"
-msgstr ""
+msgstr "Actividades"
 
 #. module: intrastat_product
 #: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_declaration__activity_exception_decoration
+#, fuzzy
 msgid "Activity Exception Decoration"
-msgstr ""
+msgstr "Indicador de excepción de actividade"
 
 #. module: intrastat_product
 #: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_declaration__activity_state
+#, fuzzy
 msgid "Activity State"
-msgstr ""
+msgstr "Estado da actividade"
 
 #. module: intrastat_product
 #: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_declaration__activity_type_icon
+#, fuzzy
 msgid "Activity Type Icon"
-msgstr ""
+msgstr "Icona do tipo de actividade"
 
 #. module: intrastat_product
 #: model:intrastat.transport_mode,name:intrastat_product.intrastat_transport_4
+#, fuzzy
 msgid "Air"
-msgstr ""
+msgstr "Aire"
 
 #. module: intrastat_product
 #: model:intrastat.transport_mode,description:intrastat_product.intrastat_transport_4
+#, fuzzy
 msgid "Air Transport"
-msgstr ""
+msgstr "Transporte aéreo"
 
 #. module: intrastat_product
 #: model:res.groups,comment:intrastat_product.group_invoice_intrastat_transaction_details
+#, fuzzy
 msgid "Allow to encode Intrastat Transaction Details on Invoices"
 msgstr ""
+"Permitir codificar os detalles das transaccións de Intrastat nas facturas"
 
 #. module: intrastat_product
 #: model:ir.model.fields,help:intrastat_product.field_intrastat_product_computation_line__amount_accessory_cost_company_currency
+#, fuzzy
 msgid ""
 "Amount in company currency of the accessory costs related to this invoice "
 "line. By default, these accessory costs are computed at the pro-rata of the "
 "amount of each invoice line."
 msgstr ""
+"Importe en moeda da empresa dos custos accesorios relacionados con esta liña "
+"de factura. Por defecto, estes custos accesorios calcúlanse a prorrata do "
+"importe de cada liña de factura."
 
 #. module: intrastat_product
 #: model:ir.model.fields,help:intrastat_product.field_intrastat_product_computation_line__amount_company_currency
 #: model:ir.model.fields,help:intrastat_product.field_intrastat_product_declaration_line__amount_company_currency
+#, fuzzy
 msgid ""
 "Amount in company currency to write in the declaration. Amount in company "
 "currency = amount in invoice currency converted to company currency with the"
 " rate of the invoice date."
 msgstr ""
+"Importe na moeda da empresa que se vai escribir na declaración. Se a moeda "
+"non é a mesma, calcúlase coa taxa de cambio da data de factura."
 
 #. module: intrastat_product
 #. odoo-python
 #: code:addons/intrastat_product/models/intrastat_product_declaration.py:0
+#, fuzzy
 msgid ""
 "An XML Export already exists for %s. To re-generate it, you must first "
 "delete it."
 msgstr ""
+"Xa existe unha exportación XML para %s. Para volver xerala, primeiro debe "
+"eliminala."
 
 #. module: intrastat_product
 #: model:ir.model.constraint,message:intrastat_product.constraint_intrastat_unit_name_uniq
+#, fuzzy
 msgid "An intrastat supplementary unit with the same name already exists!"
-msgstr ""
+msgstr "Xa existe unha unidade suplementaria intrastat co mesmo nome!"
 
 #. module: intrastat_product
 #. odoo-python
 #: code:addons/intrastat_product/models/intrastat_product_declaration.py:0
+#, fuzzy
 msgid "Append"
-msgstr ""
+msgstr "Anexar"
 
 #. module: intrastat_product
 #: model_terms:ir.ui.view,arch_db:intrastat_product.intrastat_transaction_form
 #: model_terms:ir.ui.view,arch_db:intrastat_product.intrastat_transaction_mode_search
 #: model_terms:ir.ui.view,arch_db:intrastat_product.intrastat_unit_search
+#, fuzzy
 msgid "Archived"
-msgstr ""
+msgstr "Arquivado"
 
 #. module: intrastat_product
 #: model_terms:ir.ui.view,arch_db:intrastat_product.intrastat_product_declaration_view_form
+#, fuzzy
 msgid "Are you sure you want to go back to draft?"
-msgstr ""
+msgstr "Seguro que quere volver ao estado de borrador?"
 
 #. module: intrastat_product
 #. odoo-python
@@ -175,58 +225,68 @@ msgstr ""
 #: model:ir.model.fields,field_description:intrastat_product.field_res_company__intrastat_arrivals
 #: model:ir.model.fields,field_description:intrastat_product.field_res_config_settings__intrastat_arrivals
 #: model_terms:ir.ui.view,arch_db:intrastat_product.intrastat_product_declaration_view_search
+#, fuzzy
 msgid "Arrivals"
-msgstr ""
+msgstr "Chegadas"
 
 #. module: intrastat_product
 #: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_declaration__message_attachment_count
+#, fuzzy
 msgid "Attachment Count"
-msgstr ""
+msgstr "Número de ficheiros adxuntos"
 
 #. module: intrastat_product
 #: model:intrastat.transaction,description:intrastat_product.intrastat_transaction_11
+#, fuzzy
 msgid "B2B sale/purchase"
-msgstr ""
+msgstr "Venda/compra B2B"
 
 #. module: intrastat_product
 #: model:intrastat.transaction,description:intrastat_product.intrastat_transaction_12
+#, fuzzy
 msgid "B2C sale/purchase (incl. distance sale)"
-msgstr ""
+msgstr "Compra/venda B2C (incl. venda a distancia)"
 
 #. module: intrastat_product
 #: model_terms:ir.ui.view,arch_db:intrastat_product.intrastat_product_declaration_view_form
+#, fuzzy
 msgid "Back to Draft"
-msgstr ""
+msgstr "Devolver a borrador"
 
 #. module: intrastat_product
 #. odoo-python
 #: code:addons/intrastat_product/models/intrastat_product_declaration.py:0
+#, fuzzy
 msgid "Cannot delete the declaration %s because it is in Done state."
-msgstr ""
+msgstr "Non se pode eliminar a declaración %s porque está en estado Feito."
 
 #. module: intrastat_product
 #: model:ir.model.fields,field_description:intrastat_product.field_intrastat_region__code
 #: model:ir.model.fields,field_description:intrastat_product.field_intrastat_transaction__code
 #: model:ir.model.fields,field_description:intrastat_product.field_intrastat_transport_mode__code
+#, fuzzy
 msgid "Code"
-msgstr ""
+msgstr "Código"
 
 #. module: intrastat_product
 #: model:ir.model.constraint,message:intrastat_product.constraint_intrastat_region_intrastat_region_code_unique
 #: model:ir.model.constraint,message:intrastat_product.constraint_intrastat_transaction_intrastat_transaction_code_unique
 #: model:ir.model.constraint,message:intrastat_product.constraint_intrastat_transport_mode_intrastat_transport_code_unique
+#, fuzzy
 msgid "Code must be unique."
-msgstr ""
+msgstr "O código debe ser único."
 
 #. module: intrastat_product
 #: model_terms:ir.ui.view,arch_db:intrastat_product.intrastat_transaction_mode_search
+#, fuzzy
 msgid "Code or Description"
-msgstr ""
+msgstr "Código ou descrición"
 
 #. module: intrastat_product
 #: model:ir.model,name:intrastat_product.model_res_company
+#, fuzzy
 msgid "Companies"
-msgstr ""
+msgstr "Empresas"
 
 #. module: intrastat_product
 #: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_computation_line__company_id
@@ -235,123 +295,149 @@ msgstr ""
 #: model:ir.model.fields,field_description:intrastat_product.field_intrastat_region__company_id
 #: model:ir.model.fields,field_description:intrastat_product.field_intrastat_transaction__company_id
 #: model_terms:ir.ui.view,arch_db:intrastat_product.intrastat_transaction_mode_search
+#, fuzzy
 msgid "Company"
-msgstr ""
+msgstr "Empresa"
 
 #. module: intrastat_product
 #: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_computation_line__company_country_code
 #: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_declaration__company_country_code
 #: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_declaration_line__company_country_code
+#, fuzzy
 msgid "Company Country Code"
-msgstr ""
+msgstr "Código de país da empresa"
 
 #. module: intrastat_product
 #: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_computation_line__company_currency_id
 #: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_declaration_line__company_currency_id
+#, fuzzy
 msgid "Company currency"
-msgstr ""
+msgstr "Moeda da empresa"
 
 #. module: intrastat_product
 #. odoo-python
 #: code:addons/intrastat_product/report/intrastat_product_report_xls.py:0
 #: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_declaration__computation_line_ids
 #: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_declaration_line__computation_line_ids
+#, fuzzy
 msgid "Computation Lines"
-msgstr ""
+msgstr "Liñas de cálculo"
 
 #. module: intrastat_product
 #: model_terms:ir.ui.view,arch_db:intrastat_product.view_move_form
+#, fuzzy
 msgid "Compute"
-msgstr ""
+msgstr "Calcular"
 
 #. module: intrastat_product
 #: model:ir.model,name:intrastat_product.model_res_config_settings
+#, fuzzy
 msgid "Config Settings"
-msgstr ""
+msgstr "Axustes de configuración"
 
 #. module: intrastat_product
 #: model_terms:ir.ui.view,arch_db:intrastat_product.intrastat_product_declaration_view_form
+#, fuzzy
 msgid "Confirm"
-msgstr ""
+msgstr "Confirmar"
 
 #. module: intrastat_product
 #: model:ir.model.fields.selection,name:intrastat_product.selection__intrastat_product_declaration__state__confirmed
 #: model_terms:ir.ui.view,arch_db:intrastat_product.intrastat_product_declaration_view_search
+#, fuzzy
 msgid "Confirmed"
-msgstr ""
+msgstr "Confirmado"
 
 #. module: intrastat_product
 #: model:ir.model,name:intrastat_product.model_res_partner
+#, fuzzy
 msgid "Contact"
-msgstr ""
+msgstr "Contacto"
 
 #. module: intrastat_product
 #. odoo-python
 #: code:addons/intrastat_product/models/intrastat_product_declaration.py:0
+#, fuzzy
 msgid ""
 "Conversion from unit of measure <em>%(source_uom)s</em> to "
 "<em>%(target_uom)s</em>, which is configured on the intrastat supplementary "
 "unit <i>%(intrastat_unit)s</i> of H.S. code <i>%(hs_code)s</i>, is not "
 "implemented yet"
 msgstr ""
+"A conversión da unidade de medida <em>%(source_uom)s</em> a <em>%(target_uom)"
+"s</em>, que se configura na unidade suplementaria intrastat <i>%"
+"(intrastat_unit)s</i > co código H.S. <i>%(hs_code)s</i>, aínda non está "
+"implementada"
 
 #. module: intrastat_product
 #. odoo-python
 #: code:addons/intrastat_product/models/intrastat_product_declaration.py:0
+#, fuzzy
 msgid ""
 "Conversion from unit of measure <em>%(source_uom)s</em> to <em>Kg</em> "
 "cannot be done automatically. It is needed for product <i>%(product)s</i> "
 "whose unit of measure is <i>%(product_uom)s</i>"
 msgstr ""
+"A conversión da unidade de medida <em>%(source_uom)s</em> a <em>Kg</em> non "
+"se pode realizar automaticamente. É necesario para o produto <i>%(product)s</"
+"i> cuxa unidade de medida é <i>%(product_uom)s</i>"
 
 #. module: intrastat_product
 #: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_computation_line__src_dest_country_id
 #: model:ir.model.fields,field_description:intrastat_product.field_intrastat_region__country_id
 #: model:ir.model.fields,field_description:intrastat_product.field_res_config_settings__country_id
 #: model_terms:ir.ui.view,arch_db:intrastat_product.intrastat_region_view_search
+#, fuzzy
 msgid "Country"
-msgstr ""
+msgstr "País"
 
 #. module: intrastat_product
 #: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_computation_line__src_dest_country_code
 #: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_declaration_line__src_dest_country_code
+#, fuzzy
 msgid "Country Code"
-msgstr ""
+msgstr "Código de país"
 
 #. module: intrastat_product
 #: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_computation_line__product_origin_country_code
+#, fuzzy
 msgid "Country Code of Origin of the Product"
-msgstr ""
+msgstr "Código de país de orixe do produto"
 
 #. module: intrastat_product
 #. odoo-python
 #: code:addons/intrastat_product/report/intrastat_product_report_xls.py:0
+#, fuzzy
 msgid "Country Code of Origin/Destination"
-msgstr ""
+msgstr "Código de país de orixe/destino"
 
 #. module: intrastat_product
 #: model:ir.model.fields,field_description:intrastat_product.field_account_move_intrastat_line__product_origin_country_id
 #: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_computation_line__product_origin_country_id
 #: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_declaration_line__product_origin_country_code
+#, fuzzy
 msgid "Country of Origin of the Product"
-msgstr ""
+msgstr "País de orixe do produto"
 
 #. module: intrastat_product
 #. odoo-python
 #: code:addons/intrastat_product/report/intrastat_product_report_xls.py:0
 #: model:ir.model.fields,help:intrastat_product.field_intrastat_product_computation_line__src_dest_country_id
+#, fuzzy
 msgid "Country of Origin/Destination"
-msgstr ""
+msgstr "País de orixe/destino"
 
 #. module: intrastat_product
 #: model:ir.model.fields,help:intrastat_product.field_intrastat_product_computation_line__product_origin_country_id
+#, fuzzy
 msgid "Country of origin of the product i.e. product 'made in ____'"
-msgstr ""
+msgstr "País de orixe do produto, como por exemplo 'Feito en ____'"
 
 #. module: intrastat_product
 #: model:ir.model.fields,help:intrastat_product.field_account_move_intrastat_line__product_origin_country_id
+#, fuzzy
 msgid "Country of origin of the product i.e. product 'made in ____'."
-msgstr ""
+msgstr "País de orixe do produto, como por exemplo 'Feito en ____'."
 
 #. module: intrastat_product
 #: model:ir.model.fields,field_description:intrastat_product.field_account_move_intrastat_line__create_uid
@@ -363,8 +449,9 @@ msgstr ""
 #: model:ir.model.fields,field_description:intrastat_product.field_intrastat_transaction__create_uid
 #: model:ir.model.fields,field_description:intrastat_product.field_intrastat_transport_mode__create_uid
 #: model:ir.model.fields,field_description:intrastat_product.field_intrastat_unit__create_uid
+#, fuzzy
 msgid "Created by"
-msgstr ""
+msgstr "Creado por"
 
 #. module: intrastat_product
 #: model:ir.model.fields,field_description:intrastat_product.field_account_move_intrastat_line__create_date
@@ -376,67 +463,78 @@ msgstr ""
 #: model:ir.model.fields,field_description:intrastat_product.field_intrastat_transaction__create_date
 #: model:ir.model.fields,field_description:intrastat_product.field_intrastat_transport_mode__create_date
 #: model:ir.model.fields,field_description:intrastat_product.field_intrastat_unit__create_date
+#, fuzzy
 msgid "Created on"
-msgstr ""
+msgstr "Creado o"
 
 #. module: intrastat_product
 #: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_declaration__currency_id
+#, fuzzy
 msgid "Currency"
-msgstr ""
+msgstr "Moeda"
 
 #. module: intrastat_product
 #: model_terms:ir.ui.view,arch_db:intrastat_product.intrastat_product_declaration_view_search
+#, fuzzy
 msgid "Date"
-msgstr ""
+msgstr "Data"
 
 #. module: intrastat_product
 #: model_terms:ir.ui.view,arch_db:intrastat_product.intrastat_product_computation_line_view_form
+#, fuzzy
 msgid "Declaration"
-msgstr ""
+msgstr "Declaración"
 
 #. module: intrastat_product
 #: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_computation_line__declaration_line_id
+#, fuzzy
 msgid "Declaration Line"
-msgstr ""
+msgstr "Liña de declaración"
 
 #. module: intrastat_product
 #. odoo-python
 #: code:addons/intrastat_product/report/intrastat_product_report_xls.py:0
 #: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_declaration__declaration_line_ids
 #: model_terms:ir.ui.view,arch_db:intrastat_product.intrastat_product_declaration_view_form
+#, fuzzy
 msgid "Declaration Lines"
-msgstr ""
+msgstr "Liñas de declaración"
 
 #. module: intrastat_product
 #: model:ir.model.fields,field_description:intrastat_product.field_res_company__intrastat_region_id
 #: model:ir.model.fields,field_description:intrastat_product.field_res_config_settings__intrastat_region_id
+#, fuzzy
 msgid "Default Intrastat Region"
-msgstr ""
+msgstr "Rexión Intrastat predeterminada"
 
 #. module: intrastat_product
 #: model:ir.model.fields,field_description:intrastat_product.field_res_company__intrastat_transport_id
 #: model:ir.model.fields,field_description:intrastat_product.field_res_config_settings__intrastat_transport_id
+#, fuzzy
 msgid "Default Transport Mode"
-msgstr ""
+msgstr "Modo de transporte predeterminado"
 
 #. module: intrastat_product
 #: model:ir.model.fields,field_description:intrastat_product.field_intrastat_region__description
 #: model:ir.model.fields,field_description:intrastat_product.field_intrastat_transaction__description
 #: model:ir.model.fields,field_description:intrastat_product.field_intrastat_transport_mode__description
 #: model:ir.model.fields,field_description:intrastat_product.field_intrastat_unit__description
+#, fuzzy
 msgid "Description"
-msgstr ""
+msgstr "Descrición"
 
 #. module: intrastat_product
 #: model_terms:ir.ui.view,arch_db:intrastat_product.view_move_form
+#, fuzzy
 msgid "Destination Country"
-msgstr ""
+msgstr "País de destino"
 
 #. module: intrastat_product
 #: model:ir.model.fields,help:intrastat_product.field_account_bank_statement_line__src_dest_country_id
 #: model:ir.model.fields,help:intrastat_product.field_account_move__src_dest_country_id
+#, fuzzy
 msgid "Destination country for dispatches. Origin country for arrivals."
-msgstr ""
+msgstr "País de destino para despachos. País de orixe para chegadas."
 
 #. module: intrastat_product
 #. odoo-python
@@ -444,8 +542,9 @@ msgstr ""
 #: model:ir.model.fields,field_description:intrastat_product.field_res_company__intrastat_dispatches
 #: model:ir.model.fields,field_description:intrastat_product.field_res_config_settings__intrastat_dispatches
 #: model_terms:ir.ui.view,arch_db:intrastat_product.intrastat_product_declaration_view_search
+#, fuzzy
 msgid "Dispatches"
-msgstr ""
+msgstr "Despachos"
 
 #. module: intrastat_product
 #: model:ir.model.fields,field_description:intrastat_product.field_account_move_intrastat_line__display_name
@@ -457,142 +556,168 @@ msgstr ""
 #: model:ir.model.fields,field_description:intrastat_product.field_intrastat_transaction__display_name
 #: model:ir.model.fields,field_description:intrastat_product.field_intrastat_transport_mode__display_name
 #: model:ir.model.fields,field_description:intrastat_product.field_intrastat_unit__display_name
+#, fuzzy
 msgid "Display Name"
-msgstr ""
+msgstr "Nome para mostrar"
 
 #. module: intrastat_product
 #: model:ir.model.fields.selection,name:intrastat_product.selection__intrastat_product_declaration__state__done
 #: model_terms:ir.ui.view,arch_db:intrastat_product.intrastat_product_declaration_view_search
+#, fuzzy
 msgid "Done"
-msgstr ""
+msgstr "Feito"
 
 #. module: intrastat_product
 #: model:ir.model.fields.selection,name:intrastat_product.selection__intrastat_product_declaration__state__draft
 #: model_terms:ir.ui.view,arch_db:intrastat_product.intrastat_product_declaration_view_search
+#, fuzzy
 msgid "Draft"
-msgstr ""
+msgstr "Borrador"
 
 #. module: intrastat_product
 #: model:ir.actions.report,name:intrastat_product.intrastat_product_xlsx_report
 #: model_terms:ir.ui.view,arch_db:intrastat_product.intrastat_product_declaration_view_form
+#, fuzzy
 msgid "Excel Export"
-msgstr ""
+msgstr "Exportación a Excel"
 
 #. module: intrastat_product
 #. odoo-python
 #: code:addons/intrastat_product/models/intrastat_product_declaration.py:0
+#, fuzzy
 msgid "Extended"
-msgstr ""
+msgstr "Extendido"
 
 #. module: intrastat_product
 #: model:intrastat.transaction,description:intrastat_product.intrastat_transaction_33
+#, fuzzy
 msgid "Financial leasing"
-msgstr ""
+msgstr "Arrendamento financeiro"
 
 #. module: intrastat_product
 #. odoo-python
 #: code:addons/intrastat_product/report/intrastat_product_report_xls.py:0
 #: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_computation_line__amount_company_currency
 #: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_declaration_line__amount_company_currency
+#, fuzzy
 msgid "Fiscal Value"
-msgstr ""
+msgstr "Valor fiscal"
 
 #. module: intrastat_product
 #: model:intrastat.transport_mode,name:intrastat_product.intrastat_transport_7
+#, fuzzy
 msgid "Fixed installations"
-msgstr ""
+msgstr "Instalacións fixas"
 
 #. module: intrastat_product
 #: model:intrastat.transport_mode,description:intrastat_product.intrastat_transport_7
+#, fuzzy
 msgid "Fixed transport installations (e.g. pipelines, high-tension cables)"
 msgstr ""
+"Instalacións de transporte fixas (p. ex. tubaxes, cables de alta tensión)"
 
 #. module: intrastat_product
 #: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_declaration__message_follower_ids
+#, fuzzy
 msgid "Followers"
-msgstr ""
+msgstr "Seguidores"
 
 #. module: intrastat_product
 #: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_declaration__message_partner_ids
+#, fuzzy
 msgid "Followers (Partners)"
-msgstr ""
+msgstr "Seguidores (Contactos)"
 
 #. module: intrastat_product
 #: model:ir.model.fields,help:intrastat_product.field_intrastat_product_declaration__activity_type_icon
+#, fuzzy
 msgid "Font awesome icon e.g. fa-tasks"
-msgstr ""
+msgstr "Icona de Font Awesome p. ex. fa-tasks"
 
 #. module: intrastat_product
 #. odoo-python
 #: code:addons/intrastat_product/models/intrastat_product_declaration.py:0
 #: model_terms:ir.ui.view,arch_db:intrastat_product.intrastat_product_declaration_view_form
+#, fuzzy
 msgid "Generate Lines from Invoices"
-msgstr ""
+msgstr "Xerar liñas desde facturas"
 
 #. module: intrastat_product
 #. odoo-python
 #: code:addons/intrastat_product/models/intrastat_product_declaration.py:0
+#, fuzzy
 msgid "Generate XML Declaration File"
-msgstr ""
+msgstr "Xerar ficheiro XML de declaración"
 
 #. module: intrastat_product
 #: model_terms:ir.ui.view,arch_db:intrastat_product.intrastat_product_declaration_view_form
+#, fuzzy
 msgid "Generate XML File"
-msgstr ""
+msgstr "Xerar ficheiro XML"
 
 #. module: intrastat_product
 #: model_terms:ir.ui.view,arch_db:intrastat_product.intrastat_product_declaration_view_form
+#, fuzzy
 msgid "Generate XML file and set declaration to 'Done'"
-msgstr ""
+msgstr "Xerar ficheiro XML e establecer a declaración en \"Feito\""
 
 #. module: intrastat_product
 #: model_terms:ir.ui.view,arch_db:intrastat_product.intrastat_product_declaration_view_form
+#, fuzzy
 msgid "Generate declaration lines"
-msgstr ""
+msgstr "Xerar liñas de declaración"
 
 #. module: intrastat_product
 #. odoo-python
 #: code:addons/intrastat_product/models/intrastat_product_declaration.py:0
+#, fuzzy
 msgid "Generate lines from invoices: results"
-msgstr ""
+msgstr "Xerar liñas desde facturas: resultados"
 
 #. module: intrastat_product
 #. odoo-python
 #: code:addons/intrastat_product/models/intrastat_product_declaration.py:0
+#, fuzzy
 msgid "Go to Accounting Configuration Settings screen"
-msgstr ""
+msgstr "Ir á pantalla de axustes de configuración de contabilidade"
 
 #. module: intrastat_product
 #: model_terms:ir.ui.view,arch_db:intrastat_product.intrastat_product_declaration_view_search
 #: model_terms:ir.ui.view,arch_db:intrastat_product.intrastat_transaction_mode_search
 #: model_terms:ir.ui.view,arch_db:intrastat_product.intrastat_unit_search
+#, fuzzy
 msgid "Group By"
-msgstr ""
+msgstr "Agrupar por"
 
 #. module: intrastat_product
 #: model:ir.model,name:intrastat_product.model_hs_code
+#, fuzzy
 msgid "H.S. Code"
-msgstr ""
+msgstr "Código HS"
 
 #. module: intrastat_product
 #: model:ir.ui.menu,name:intrastat_product.intrastat_code_menu
+#, fuzzy
 msgid "H.S. Codes"
-msgstr ""
+msgstr "Códigos HS"
 
 #. module: intrastat_product
 #: model_terms:ir.ui.view,arch_db:intrastat_product.report_invoice_document_intrastat_product
+#, fuzzy
 msgid "HS Code"
-msgstr ""
+msgstr "Código HS"
 
 #. module: intrastat_product
 #: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_declaration__has_message
+#, fuzzy
 msgid "Has Message"
-msgstr ""
+msgstr "Ten unha mensaxe"
 
 #. module: intrastat_product
 #: model:intrastat.transaction,description:intrastat_product.intrastat_transaction_91
+#, fuzzy
 msgid "Hire, loan, and operational leasing longer than 24 months"
-msgstr ""
+msgstr "Alugueiro, préstamo e arrendamento operativo a máis de 24 meses"
 
 #. module: intrastat_product
 #: model:ir.model.fields,field_description:intrastat_product.field_account_move_intrastat_line__id
@@ -604,53 +729,62 @@ msgstr ""
 #: model:ir.model.fields,field_description:intrastat_product.field_intrastat_transaction__id
 #: model:ir.model.fields,field_description:intrastat_product.field_intrastat_transport_mode__id
 #: model:ir.model.fields,field_description:intrastat_product.field_intrastat_unit__id
+#, fuzzy
 msgid "ID"
-msgstr ""
+msgstr "ID"
 
 #. module: intrastat_product
 #: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_declaration__activity_exception_icon
+#, fuzzy
 msgid "Icon"
-msgstr ""
+msgstr "Icona"
 
 #. module: intrastat_product
 #: model:ir.model.fields,help:intrastat_product.field_intrastat_product_declaration__activity_exception_icon
+#, fuzzy
 msgid "Icon to indicate an exception activity."
-msgstr ""
+msgstr "Icona para indicar unha actividade de excepción."
 
 #. module: intrastat_product
 #: model:ir.model.fields,help:intrastat_product.field_intrastat_product_declaration__message_needaction
+#, fuzzy
 msgid "If checked, new messages require your attention."
-msgstr ""
+msgstr "Se está marcada, hai novas mensaxes que requiren a súa atención."
 
 #. module: intrastat_product
 #: model:ir.model.fields,help:intrastat_product.field_intrastat_product_declaration__message_has_error
+#, fuzzy
 msgid "If checked, some messages have a delivery error."
-msgstr ""
+msgstr "Se está marcada, algunhas mensaxes teñen erro de envío."
 
 #. module: intrastat_product
 #: model:ir.model.fields,field_description:intrastat_product.field_res_company__intrastat_accessory_costs
 #: model:ir.model.fields,field_description:intrastat_product.field_res_config_settings__intrastat_accessory_costs
 #: model_terms:ir.ui.view,arch_db:intrastat_product.view_res_config_settings
+#, fuzzy
 msgid "Include Accessory Costs in Fiscal Value of Product"
-msgstr ""
+msgstr "Incluír custos accesorios no valor fiscal do produto"
 
 #. module: intrastat_product
 #. odoo-python
 #: code:addons/intrastat_product/report/intrastat_product_report_xls.py:0
 #: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_computation_line__incoterm_id
 #: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_declaration_line__incoterm_id
+#, fuzzy
 msgid "Incoterm"
-msgstr ""
+msgstr "Incoterm"
 
 #. module: intrastat_product
 #: model:intrastat.transport_mode,name:intrastat_product.intrastat_transport_8
+#, fuzzy
 msgid "Inland waterway"
-msgstr ""
+msgstr "Vía navegable"
 
 #. module: intrastat_product
 #: model:intrastat.transport_mode,description:intrastat_product.intrastat_transport_8
+#, fuzzy
 msgid "Inland waterway transport"
-msgstr ""
+msgstr "Transporte fluvial"
 
 #. module: intrastat_product
 #. odoo-python
@@ -659,8 +793,9 @@ msgstr ""
 #: model:ir.model.fields,field_description:intrastat_product.field_account_move_line__hs_code_id
 #: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_computation_line__hs_code_id
 #: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_declaration_line__hs_code_id
+#, fuzzy
 msgid "Intrastat Code"
-msgstr ""
+msgstr "Código Intrastat"
 
 #. module: intrastat_product
 #: model:ir.model.fields,field_description:intrastat_product.field_account_bank_statement_line__intrastat
@@ -668,25 +803,29 @@ msgstr ""
 #: model:ir.model.fields,field_description:intrastat_product.field_res_company__intrastat
 #: model:ir.model.fields,field_description:intrastat_product.field_res_config_settings__intrastat
 #: model:ir.model.fields,field_description:intrastat_product.field_sale_order__intrastat
+#, fuzzy
 msgid "Intrastat Declaration"
-msgstr ""
+msgstr "Declaración de produto Intrastat"
 
 #. module: intrastat_product
 #: model:ir.model.fields,field_description:intrastat_product.field_account_bank_statement_line__intrastat_line_ids
 #: model:ir.model.fields,field_description:intrastat_product.field_account_move__intrastat_line_ids
+#, fuzzy
 msgid "Intrastat Declaration Details"
-msgstr ""
+msgstr "Detalles da declaración Intrastat"
 
 #. module: intrastat_product
 #: model:ir.model.fields,help:intrastat_product.field_account_bank_statement_line__intrastat_transaction_id
 #: model:ir.model.fields,help:intrastat_product.field_account_move__intrastat_transaction_id
+#, fuzzy
 msgid "Intrastat Nature of Transaction"
-msgstr ""
+msgstr "Natureza intrastat da transacción"
 
 #. module: intrastat_product
 #: model:ir.model,name:intrastat_product.model_intrastat_product_computation_line
+#, fuzzy
 msgid "Intrastat Product Computation Lines"
-msgstr ""
+msgstr "Liñas de cálculo de Intrastat"
 
 #. module: intrastat_product
 #: model:ir.actions.act_window,name:intrastat_product.intrastat_product_intrastat_product_declaration_action
@@ -694,19 +833,22 @@ msgstr ""
 #: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_computation_line__parent_id
 #: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_declaration_line__parent_id
 #: model:ir.ui.menu,name:intrastat_product.intrastat_product_intrastat_product_declaration_menu
+#, fuzzy
 msgid "Intrastat Product Declaration"
-msgstr ""
+msgstr "Declaración de produto Intrastat"
 
 #. module: intrastat_product
 #. odoo-python
 #: code:addons/intrastat_product/models/intrastat_product_declaration.py:0
+#, fuzzy
 msgid "Intrastat Product Declaration %(declaration_type)s %(year_month)s"
-msgstr ""
+msgstr "Declaración de produto Intrastat %(declaration_type)s %(year_month)s"
 
 #. module: intrastat_product
 #: model:ir.model,name:intrastat_product.model_intrastat_product_declaration_line
+#, fuzzy
 msgid "Intrastat Product Declaration Lines"
-msgstr ""
+msgstr "Liñas de declaración Intrastat"
 
 #. module: intrastat_product
 #. odoo-python
@@ -714,39 +856,45 @@ msgstr ""
 #: model:ir.model,name:intrastat_product.model_intrastat_region
 #: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_computation_line__region_id
 #: model:ir.model.fields,field_description:intrastat_product.field_stock_warehouse__region_id
+#, fuzzy
 msgid "Intrastat Region"
-msgstr ""
+msgstr "Rexión Intrastat"
 
 #. module: intrastat_product
 #. odoo-python
 #: code:addons/intrastat_product/report/intrastat_product_report_xls.py:0
+#, fuzzy
 msgid "Intrastat Region Code"
-msgstr ""
+msgstr "Código de rexión Intrastat"
 
 #. module: intrastat_product
 #: model:ir.actions.act_window,name:intrastat_product.intrastat_region_action
 #: model:ir.ui.menu,name:intrastat_product.intrastat_region_menu
+#, fuzzy
 msgid "Intrastat Regions"
-msgstr ""
+msgstr "Rexións Intrastat"
 
 #. module: intrastat_product
 #: model_terms:ir.ui.view,arch_db:intrastat_product.intrastat_result_view_form
+#, fuzzy
 msgid "Intrastat Result View"
-msgstr ""
+msgstr "Vista dos resultados de Intrastat"
 
 #. module: intrastat_product
 #: model:ir.model.fields,field_description:intrastat_product.field_hs_code__intrastat_unit_id
 #: model:ir.model.fields,help:intrastat_product.field_intrastat_product_computation_line__intrastat_unit_id
 #: model:ir.model.fields,help:intrastat_product.field_intrastat_product_declaration_line__intrastat_unit_id
+#, fuzzy
 msgid "Intrastat Supplementary Unit"
-msgstr ""
+msgstr "Unidade suplementaria Intrastat"
 
 #. module: intrastat_product
 #. odoo-python
 #: code:addons/intrastat_product/models/intrastat_product_declaration.py:0
 #: model:ir.model,name:intrastat_product.model_intrastat_unit
+#, fuzzy
 msgid "Intrastat Supplementary Units"
-msgstr ""
+msgstr "Unidades suplementarias de Intrastat"
 
 #. module: intrastat_product
 #. odoo-python
@@ -754,103 +902,121 @@ msgstr ""
 #: model:ir.model,name:intrastat_product.model_intrastat_transaction
 #: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_computation_line__transaction_id
 #: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_declaration_line__transaction_id
+#, fuzzy
 msgid "Intrastat Transaction"
-msgstr ""
+msgstr "Transacción Intrastat"
 
 #. module: intrastat_product
 #. odoo-python
 #: code:addons/intrastat_product/report/intrastat_product_report_xls.py:0
+#, fuzzy
 msgid "Intrastat Transaction Code"
-msgstr ""
+msgstr "Código de transacción Intrastat"
 
 #. module: intrastat_product
 #: model:ir.model.fields,field_description:intrastat_product.field_account_bank_statement_line__intrastat_transaction_id
 #: model:ir.model.fields,field_description:intrastat_product.field_account_move__intrastat_transaction_id
+#, fuzzy
 msgid "Intrastat Transaction Type"
-msgstr ""
+msgstr "Tipo de transacción Intrastat"
 
 #. module: intrastat_product
 #: model:ir.model,name:intrastat_product.model_intrastat_transport_mode
 #: model:ir.model.fields,field_description:intrastat_product.field_account_bank_statement_line__intrastat_transport_id
 #: model:ir.model.fields,field_description:intrastat_product.field_account_move__intrastat_transport_id
+#, fuzzy
 msgid "Intrastat Transport Mode"
-msgstr ""
+msgstr "Modo de transporte Intrastat"
 
 #. module: intrastat_product
 #: model:ir.model,name:intrastat_product.model_report_intrastat_product_product_declaration_xls
+#, fuzzy
 msgid "Intrastat declaration"
-msgstr ""
+msgstr "Declaración de produto Intrastat"
 
 #. module: intrastat_product
 #: model:ir.model,name:intrastat_product.model_account_move_intrastat_line
+#, fuzzy
 msgid "Intrastat declaration details"
-msgstr ""
+msgstr "Detalles da declaración Intrastat"
 
 #. module: intrastat_product
 #: model_terms:ir.ui.view,arch_db:intrastat_product.report_invoice_document_intrastat_product
+#, fuzzy
 msgid "Intrastat information"
-msgstr ""
+msgstr "Información Intrastat"
 
 #. module: intrastat_product
 #: model_terms:ir.ui.view,arch_db:intrastat_product.view_move_form
+#, fuzzy
 msgid "Intrastat transaction details"
-msgstr ""
+msgstr "Detalles da transacción Intrastat"
 
 #. module: intrastat_product
 #. odoo-python
 #: code:addons/intrastat_product/models/intrastat_product_declaration.py:0
+#, fuzzy
 msgid "Invalid Year!"
-msgstr ""
+msgstr "Ano inválido!"
 
 #. module: intrastat_product
 #: model:ir.model,name:intrastat_product.model_stock_location
+#, fuzzy
 msgid "Inventory Locations"
-msgstr ""
+msgstr "Localizacións de inventario"
 
 #. module: intrastat_product
 #. odoo-python
 #: code:addons/intrastat_product/report/intrastat_product_report_xls.py:0
 #: model:ir.model.fields,field_description:intrastat_product.field_account_move_intrastat_line__move_id
 #: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_computation_line__invoice_id
+#, fuzzy
 msgid "Invoice"
-msgstr ""
+msgstr "Factura"
 
 #. module: intrastat_product
 #: model:res.groups,name:intrastat_product.group_invoice_intrastat_transaction_details
+#, fuzzy
 msgid "Invoice Intrastat Transaction Details"
-msgstr ""
+msgstr "Detalles da transacción de Intrastat da factura"
 
 #. module: intrastat_product
 #: model:ir.model.fields,field_description:intrastat_product.field_account_move_intrastat_line__invoice_line_id
 #: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_computation_line__invoice_line_id
+#, fuzzy
 msgid "Invoice Line"
-msgstr ""
+msgstr "Liña de factura"
 
 #. module: intrastat_product
 #. odoo-python
 #: code:addons/intrastat_product/models/intrastat_product_declaration.py:0
+#, fuzzy
 msgid "Invoices/Refunds"
-msgstr ""
+msgstr "Facturas/Reembolsos"
 
 #. module: intrastat_product
 #: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_declaration__message_is_follower
+#, fuzzy
 msgid "Is Follower"
-msgstr ""
+msgstr "É seguidor"
 
 #. module: intrastat_product
 #: model:ir.model,name:intrastat_product.model_account_move
+#, fuzzy
 msgid "Journal Entry"
-msgstr ""
+msgstr "Asento contable"
 
 #. module: intrastat_product
 #: model:ir.model,name:intrastat_product.model_account_move_line
+#, fuzzy
 msgid "Journal Item"
-msgstr ""
+msgstr "Apunte contable"
 
 #. module: intrastat_product
 #: model_terms:ir.ui.view,arch_db:intrastat_product.intrastat_product_declaration_line_view_form
+#, fuzzy
 msgid "Kg"
-msgstr ""
+msgstr "Kg"
 
 #. module: intrastat_product
 #: model:ir.model.fields,field_description:intrastat_product.field_account_move_intrastat_line__write_uid
@@ -862,8 +1028,9 @@ msgstr ""
 #: model:ir.model.fields,field_description:intrastat_product.field_intrastat_transaction__write_uid
 #: model:ir.model.fields,field_description:intrastat_product.field_intrastat_transport_mode__write_uid
 #: model:ir.model.fields,field_description:intrastat_product.field_intrastat_unit__write_uid
+#, fuzzy
 msgid "Last Updated by"
-msgstr ""
+msgstr "Última actualización por"
 
 #. module: intrastat_product
 #: model:ir.model.fields,field_description:intrastat_product.field_account_move_intrastat_line__write_date
@@ -875,255 +1042,307 @@ msgstr ""
 #: model:ir.model.fields,field_description:intrastat_product.field_intrastat_transaction__write_date
 #: model:ir.model.fields,field_description:intrastat_product.field_intrastat_transport_mode__write_date
 #: model:ir.model.fields,field_description:intrastat_product.field_intrastat_unit__write_date
+#, fuzzy
 msgid "Last Updated on"
-msgstr ""
+msgstr "Última actualización o"
 
 #. module: intrastat_product
 #: model_terms:ir.ui.view,arch_db:intrastat_product.intrastat_product_declaration_line_view_tree
+#, fuzzy
 msgid "Line"
-msgstr ""
+msgstr "Liña"
 
 #. module: intrastat_product
 #: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_declaration_line__line_number
+#, fuzzy
 msgid "Line Number"
-msgstr ""
+msgstr "Número de liña"
 
 #. module: intrastat_product
 #: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_declaration__message_has_error
+#, fuzzy
 msgid "Message Delivery error"
-msgstr ""
+msgstr "Erro de envío de mensaxe"
 
 #. module: intrastat_product
 #: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_declaration__message_ids
+#, fuzzy
 msgid "Messages"
-msgstr ""
+msgstr "Mensaxes"
 
 #. module: intrastat_product
 #. odoo-python
 #: code:addons/intrastat_product/models/intrastat_product_declaration.py:0
+#, fuzzy
 msgid "Missing <em>Country of Origin</em>"
-msgstr ""
+msgstr "Falta <em>País de orixe</em>"
 
 #. module: intrastat_product
 #. odoo-python
 #: code:addons/intrastat_product/models/intrastat_product_declaration.py:0
+#, fuzzy
 msgid "Missing <em>Country</em>"
-msgstr ""
+msgstr "Falta <em>País</em>"
 
 #. module: intrastat_product
 #. odoo-python
 #: code:addons/intrastat_product/models/intrastat_product_declaration.py:0
+#, fuzzy
 msgid "Missing <em>H.S. Code</em>"
-msgstr ""
+msgstr "Falta <em>Código H.S.</em>"
 
 #. module: intrastat_product
 #. odoo-python
 #: code:addons/intrastat_product/models/intrastat_product_declaration.py:0
+#, fuzzy
 msgid "Missing <em>VAT Number</em>"
-msgstr ""
+msgstr "Falta <em>NIF</em>"
 
 #. module: intrastat_product
 #. odoo-python
 #: code:addons/intrastat_product/models/intrastat_product_declaration.py:0
+#, fuzzy
 msgid "Missing link to a <em>regular unit of measure</em>"
-msgstr ""
+msgstr "Falta a ligazón a unha <em>unidade de medida regular</em>"
 
 #. module: intrastat_product
 #. odoo-python
 #: code:addons/intrastat_product/models/intrastat_product_declaration.py:0
+#, fuzzy
 msgid "Missing unit of measure"
-msgstr ""
+msgstr "Falta a unidade de medida"
 
 #. module: intrastat_product
 #. odoo-python
 #: code:addons/intrastat_product/models/intrastat_product_declaration.py:0
+#, fuzzy
 msgid "Missing weight on product %s."
-msgstr ""
+msgstr "Falta o peso do produto %s."
 
 #. module: intrastat_product
 #: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_declaration__month
+#, fuzzy
 msgid "Month"
-msgstr ""
+msgstr "Mes"
 
 #. module: intrastat_product
 #: model:intrastat.transaction,description:intrastat_product.intrastat_transaction_31
+#, fuzzy
 msgid ""
 "Movements to/from a warehouse (excluding call-off and consignment stock)"
 msgstr ""
+"Movementos cara a/desde un almacén (excluídas as existencias a demanda e en "
+"consignación)"
 
 #. module: intrastat_product
 #: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_declaration__my_activity_date_deadline
+#, fuzzy
 msgid "My Activity Deadline"
-msgstr ""
+msgstr "Data límite da miña actividade"
 
 #. module: intrastat_product
 #: model:ir.model.fields,field_description:intrastat_product.field_intrastat_region__name
 #: model:ir.model.fields,field_description:intrastat_product.field_intrastat_transport_mode__name
 #: model:ir.model.fields,field_description:intrastat_product.field_intrastat_unit__name
+#, fuzzy
 msgid "Name"
-msgstr ""
+msgstr "Nome"
 
 #. module: intrastat_product
 #: model_terms:ir.ui.view,arch_db:intrastat_product.intrastat_region_view_search
 #: model_terms:ir.ui.view,arch_db:intrastat_product.intrastat_transport_mode_search
+#, fuzzy
 msgid "Name, Code or Description"
-msgstr ""
+msgstr "Nome, Código ou Descrición"
 
 #. module: intrastat_product
 #: model:ir.model.fields,help:intrastat_product.field_intrastat_product_computation_line__weight
 #: model:ir.model.fields,help:intrastat_product.field_intrastat_product_declaration_line__weight
+#, fuzzy
 msgid "Net weight in Kg"
-msgstr ""
+msgstr "Peso neto en Kg"
 
 #. module: intrastat_product
 #: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_declaration__activity_date_deadline
+#, fuzzy
 msgid "Next Activity Deadline"
-msgstr ""
+msgstr "Data límite da seguinte actividade"
 
 #. module: intrastat_product
 #: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_declaration__activity_summary
+#, fuzzy
 msgid "Next Activity Summary"
-msgstr ""
+msgstr "Resumo da seguinte actividade"
 
 #. module: intrastat_product
 #: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_declaration__activity_type_id
+#, fuzzy
 msgid "Next Activity Type"
-msgstr ""
+msgstr "Tipo da seguinte actividade"
 
 #. module: intrastat_product
 #. odoo-python
 #: code:addons/intrastat_product/models/intrastat_product_declaration.py:0
+#, fuzzy
 msgid "Nihil"
-msgstr ""
+msgstr "Nada"
 
 #. module: intrastat_product
 #. odoo-python
 #: code:addons/intrastat_product/report/intrastat_product_report_xls.py:0
+#, fuzzy
 msgid "No"
-msgstr ""
+msgstr "Non"
 
 #. module: intrastat_product
 #. odoo-python
 #: code:addons/intrastat_product/models/intrastat_product_declaration.py:0
+#, fuzzy
 msgid "No records found for the selected period !"
-msgstr ""
+msgstr "Non se atoparon rexistros no período seleccionado!"
 
 #. module: intrastat_product
 #: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_declaration__note
 #: model:ir.model.fields,field_description:intrastat_product.field_intrastat_result_view__note
 #: model_terms:ir.ui.view,arch_db:intrastat_product.intrastat_product_declaration_view_form
+#, fuzzy
 msgid "Notes"
-msgstr ""
+msgstr "Notas"
 
 #. module: intrastat_product
 #: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_declaration__message_needaction_counter
+#, fuzzy
 msgid "Number of Actions"
-msgstr ""
+msgstr "Número de accións"
 
 #. module: intrastat_product
 #: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_declaration__num_decl_lines
+#, fuzzy
 msgid "Number of Declaration Lines"
-msgstr ""
+msgstr "Nº de liñas de declaración"
 
 #. module: intrastat_product
 #: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_declaration__message_has_error_counter
+#, fuzzy
 msgid "Number of errors"
-msgstr ""
+msgstr "Número de erros"
 
 #. module: intrastat_product
 #: model:ir.model.fields,help:intrastat_product.field_intrastat_product_declaration__message_needaction_counter
+#, fuzzy
 msgid "Number of messages requiring action"
-msgstr ""
+msgstr "Número de mensaxes que requiren unha acción"
 
 #. module: intrastat_product
 #: model:ir.model.fields,help:intrastat_product.field_intrastat_product_declaration__message_has_error_counter
+#, fuzzy
 msgid "Number of messages with delivery error"
-msgstr ""
+msgstr "Número de mensaxes con erro de envío"
 
 #. module: intrastat_product
 #: model_terms:ir.ui.view,arch_db:intrastat_product.intrastat_result_view_form
+#, fuzzy
 msgid "Ok"
-msgstr ""
+msgstr "Aceptar"
 
 #. module: intrastat_product
 #: model_terms:ir.ui.view,arch_db:intrastat_product.view_move_form
+#, fuzzy
 msgid "Origin Region"
-msgstr ""
+msgstr "Rexión de orixe"
 
 #. module: intrastat_product
 #: model_terms:ir.ui.view,arch_db:intrastat_product.report_invoice_document_intrastat_product
+#, fuzzy
 msgid "Origin country"
-msgstr ""
+msgstr "País de orixe"
 
 #. module: intrastat_product
 #: model:ir.model.fields,help:intrastat_product.field_account_bank_statement_line__src_dest_region_id
 #: model:ir.model.fields,help:intrastat_product.field_account_move__src_dest_region_id
+#, fuzzy
 msgid ""
 "Origin region for dispatches, destination region for arrivals. This field is"
 " used for the Intrastat Declaration."
 msgstr ""
+"Rexión de orixe para expedicións, rexión de destino para chegadas. Este "
+"campo úsase na Declaración Intrastat."
 
 #. module: intrastat_product
 #: model:ir.model.fields,field_description:intrastat_product.field_account_bank_statement_line__src_dest_country_id
 #: model:ir.model.fields,field_description:intrastat_product.field_account_move__src_dest_country_id
+#, fuzzy
 msgid "Origin/Destination Country"
-msgstr ""
+msgstr "País Orixe/Destino"
 
 #. module: intrastat_product
 #: model:ir.model.fields,field_description:intrastat_product.field_account_bank_statement_line__src_dest_region_id
 #: model:ir.model.fields,field_description:intrastat_product.field_account_move__src_dest_region_id
+#, fuzzy
 msgid "Origin/Destination Region"
-msgstr ""
+msgstr "Rexión Orixe/Destino"
 
 #. module: intrastat_product
 #: model:intrastat.transaction,description:intrastat_product.intrastat_transaction_99
+#, fuzzy
 msgid "Other"
-msgstr ""
+msgstr "Outro"
 
 #. module: intrastat_product
 #: model:intrastat.transport_mode,name:intrastat_product.intrastat_transport_9
+#, fuzzy
 msgid "Own propulsion"
-msgstr ""
+msgstr "Propulsión propia"
 
 #. module: intrastat_product
 #: model:intrastat.transport_mode,description:intrastat_product.intrastat_transport_9
+#, fuzzy
 msgid ""
 "Own propulsion (imported or exported means of transport crossing the border "
 "under their own power, e.g. aircraft, lorries, boats, etc.)"
 msgstr ""
+"Propulsión propia (medios de transporte importados ou exportados que cruzan "
+"a fronteira coa súa propia propulsión, por exemplo, avións, camións, barcos "
+"etc.)"
 
 #. module: intrastat_product
 #. odoo-python
 #: code:addons/intrastat_product/report/intrastat_product_report_xls.py:0
 #: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_computation_line__partner_id
+#, fuzzy
 msgid "Partner"
-msgstr ""
+msgstr "Contacto"
 
 #. module: intrastat_product
 #. odoo-python
 #: code:addons/intrastat_product/models/intrastat_product_declaration.py:0
+#, fuzzy
 msgid "Partners"
-msgstr ""
+msgstr "Contactos"
 
 #. module: intrastat_product
 #: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_declaration__year_month
+#, fuzzy
 msgid "Period"
-msgstr ""
+msgstr "Período"
 
 #. module: intrastat_product
 #: model:ir.model,name:intrastat_product.model_intrastat_result_view
+#, fuzzy
 msgid "Pop-up to show errors on intrastat report generation"
-msgstr ""
+msgstr "Ventá emerxente para mostrar erros na xeración do informe Intrastat"
 
 #. module: intrastat_product
 #: model:intrastat.transport_mode,name:intrastat_product.intrastat_transport_5
+#, fuzzy
 msgid "Post"
-msgstr ""
+msgstr "Publicar"
 
 #. module: intrastat_product
 #: model:intrastat.transport_mode,description:intrastat_product.intrastat_transport_5
+#, fuzzy
 msgid "Postal consignments"
-msgstr ""
+msgstr "Envíos postais"
 
 #. module: intrastat_product
 #. odoo-python
@@ -1131,365 +1350,463 @@ msgstr ""
 #: model:ir.model.fields,field_description:intrastat_product.field_account_move_intrastat_line__product_id
 #: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_computation_line__product_id
 #: model_terms:ir.ui.view,arch_db:intrastat_product.report_invoice_document_intrastat_product
+#, fuzzy
 msgid "Product"
-msgstr ""
+msgstr "Produto"
 
 #. module: intrastat_product
 #. odoo-python
 #: code:addons/intrastat_product/report/intrastat_product_report_xls.py:0
 #: model_terms:ir.ui.view,arch_db:intrastat_product.intrastat_product_computation_line_view_tree
 #: model_terms:ir.ui.view,arch_db:intrastat_product.intrastat_product_declaration_line_view_tree
+#, fuzzy
 msgid "Product C/O"
-msgstr ""
+msgstr "Produto C/O"
 
 #. module: intrastat_product
 #. odoo-python
 #: code:addons/intrastat_product/report/intrastat_product_report_xls.py:0
+#, fuzzy
 msgid "Product C/O Code"
-msgstr ""
+msgstr "Código C/O do produto"
 
 #. module: intrastat_product
 #. odoo-python
 #: code:addons/intrastat_product/models/intrastat_product_declaration.py:0
+#, fuzzy
 msgid "Products"
-msgstr ""
+msgstr "Produtos"
 
 #. module: intrastat_product
 #: model:ir.model.fields,field_description:intrastat_product.field_account_move_intrastat_line__quantity
+#, fuzzy
 msgid "Quantity"
-msgstr ""
+msgstr "Cantidade"
 
 #. module: intrastat_product
 #: model:intrastat.transport_mode,name:intrastat_product.intrastat_transport_2
+#, fuzzy
 msgid "Rail"
-msgstr ""
+msgstr "Ferroviario"
 
 #. module: intrastat_product
 #: model:intrastat.transport_mode,description:intrastat_product.intrastat_transport_2
+#, fuzzy
 msgid "Railway transport (including lorries on railway wagons)"
-msgstr ""
+msgstr "Transporte ferroviario (incluídos camións en vagóns ferroviarios)"
 
 #. module: intrastat_product
 #: model_terms:ir.ui.view,arch_db:intrastat_product.report_invoice_document_intrastat_product
+#, fuzzy
 msgid "Reference"
-msgstr ""
+msgstr "Referencia"
 
 #. module: intrastat_product
 #: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_computation_line__region_code
 #: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_declaration_line__region_code
+#, fuzzy
 msgid "Region Code"
-msgstr ""
+msgstr "Código da rexión"
 
 #. module: intrastat_product
 #: model:ir.model.fields,field_description:intrastat_product.field_intrastat_unit__uom_id
 #: model_terms:ir.ui.view,arch_db:intrastat_product.intrastat_unit_search
+#, fuzzy
 msgid "Regular UoM"
-msgstr ""
+msgstr "UdM regular"
 
 #. module: intrastat_product
 #: model_terms:ir.ui.view,arch_db:intrastat_product.intrastat_product_declaration_line_view_form
+#, fuzzy
 msgid "Related Transactions"
-msgstr ""
+msgstr "Transaccións relacionadas"
 
 #. module: intrastat_product
 #: model:intrastat.transaction,description:intrastat_product.intrastat_transaction_71
+#, fuzzy
 msgid ""
 "Release of goods for free circulation in a Member State with a subsequent "
 "export to another Member State"
 msgstr ""
+"Despacho a libre práctica de mercadorías nun Estado membro con exportación "
+"posterior a outro Estado membro"
 
 #. module: intrastat_product
 #. odoo-python
 #: code:addons/intrastat_product/models/intrastat_product_declaration.py:0
+#, fuzzy
 msgid "Replace"
-msgstr ""
+msgstr "Substituír"
 
 #. module: intrastat_product
 #: model:intrastat.transaction,description:intrastat_product.intrastat_transaction_23
+#, fuzzy
 msgid "Replacement (e.g. under warranty) for goods not being returned"
 msgstr ""
+"Substitución (por exemplo, en garantía) de mercadorías que non se devolven"
 
 #. module: intrastat_product
 #: model:intrastat.transaction,description:intrastat_product.intrastat_transaction_22
+#, fuzzy
 msgid "Replacement for returned goods (free of charge)"
-msgstr ""
+msgstr "Substitución dos produtos devoltos (gratuíta)"
 
 #. module: intrastat_product
 #: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_computation_line__reporting_level
 #: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_declaration__reporting_level
 #: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_declaration_line__reporting_level
+#, fuzzy
 msgid "Reporting Level"
-msgstr ""
+msgstr "Nivel de informe"
 
 #. module: intrastat_product
 #: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_declaration__activity_user_id
+#, fuzzy
 msgid "Responsible User"
-msgstr ""
+msgstr "Usuario responsable"
 
 #. module: intrastat_product
 #: model:intrastat.transaction,description:intrastat_product.intrastat_transaction_21
+#, fuzzy
 msgid "Return of goods (free of charge)"
-msgstr ""
+msgstr "Devolución de mercadorías (gratuíta)"
 
 #. module: intrastat_product
 #: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_declaration__revision
+#, fuzzy
 msgid "Revision"
-msgstr ""
+msgstr "Revisión"
 
 #. module: intrastat_product
 #: model:intrastat.transport_mode,name:intrastat_product.intrastat_transport_3
+#, fuzzy
 msgid "Road"
-msgstr ""
+msgstr "Estrada"
 
 #. module: intrastat_product
 #: model:intrastat.transport_mode,description:intrastat_product.intrastat_transport_3
+#, fuzzy
 msgid "Road Transport"
-msgstr ""
+msgstr "Transporte por estrada"
 
 #. module: intrastat_product
 #: model:ir.model,name:intrastat_product.model_sale_order
+#, fuzzy
 msgid "Sales Order"
-msgstr ""
+msgstr "Pedido de venda"
 
 #. module: intrastat_product
 #: model:intrastat.transport_mode,name:intrastat_product.intrastat_transport_1
+#, fuzzy
 msgid "Sea"
-msgstr ""
+msgstr "Mar"
 
 #. module: intrastat_product
 #: model:intrastat.transport_mode,description:intrastat_product.intrastat_transport_1
+#, fuzzy
 msgid ""
 "Sea Transport (including wagons, motor vehicles, trailers, semi-trailers and"
 " lighters on board of a ship)"
 msgstr ""
+"Transporte marítimo (incluídos vagóns, vehículos de motor, remolques, "
+"semirremolques e gabarras a bordo dun barco)"
 
 #. module: intrastat_product
 #: model:ir.model.fields,help:intrastat_product.field_intrastat_unit__uom_id
+#, fuzzy
 msgid ""
 "Select the regular Unit of Measure of Odoo that corresponds to this "
 "Intrastat Supplementary Unit."
 msgstr ""
+"Seleccione a unidade de medida normal de Odoo que corresponda a esta unidade "
+"suplementaria de Intrastat."
 
 #. module: intrastat_product
 #: model:ir.model.fields,field_description:intrastat_product.field_account_move_intrastat_line__sequence
+#, fuzzy
 msgid "Sequence"
-msgstr ""
+msgstr "Secuencia"
 
 #. module: intrastat_product
 #: model:ir.model.fields,field_description:intrastat_product.field_res_partner__invoice_intrastat_detail
 #: model:ir.model.fields,field_description:intrastat_product.field_res_users__invoice_intrastat_detail
+#, fuzzy
 msgid "Show intrastat details in invoice report"
-msgstr ""
+msgstr "Mostrar os detalles de Intrastat no informe da factura"
 
 #. module: intrastat_product
 #. odoo-python
 #: code:addons/intrastat_product/models/intrastat_product_declaration.py:0
+#, fuzzy
 msgid "Standard"
-msgstr ""
+msgstr "Estándar"
 
 #. module: intrastat_product
 #: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_declaration__state
 #: model_terms:ir.ui.view,arch_db:intrastat_product.intrastat_product_declaration_view_search
+#, fuzzy
 msgid "State"
-msgstr ""
+msgstr "Estado"
 
 #. module: intrastat_product
 #: model:ir.model.fields,help:intrastat_product.field_intrastat_product_declaration__activity_state
+#, fuzzy
 msgid ""
 "Status based on activities\n"
 "Overdue: Due date is already passed\n"
 "Today: Activity date is today\n"
 "Planned: Future activities."
 msgstr ""
+"Estado baseado en actividades\n"
+"Vencida: a data límite xa pasou\n"
+"Hoxe: a data límite é hoxe\n"
+"Planificada: actividades futuras."
 
 #. module: intrastat_product
 #. odoo-python
 #: code:addons/intrastat_product/report/intrastat_product_report_xls.py:0
 #: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_computation_line__intrastat_unit_id
 #: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_declaration_line__intrastat_unit_id
+#, fuzzy
 msgid "Suppl. Unit"
-msgstr ""
+msgstr "Unid. supl"
 
 #. module: intrastat_product
 #. odoo-python
 #: code:addons/intrastat_product/report/intrastat_product_report_xls.py:0
 #: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_computation_line__suppl_unit_qty
 #: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_declaration_line__suppl_unit_qty
+#, fuzzy
 msgid "Suppl. Unit Qty"
-msgstr ""
+msgstr "Ctd. unid. supl"
 
 #. module: intrastat_product
 #: model:ir.actions.act_window,name:intrastat_product.intrastat_unit_action
 #: model:ir.ui.menu,name:intrastat_product.intrastat_unit_menu
+#, fuzzy
 msgid "Supplementary Units"
-msgstr ""
+msgstr "Cantidade de unidades suplementarias"
 
 #. module: intrastat_product
 #: model:ir.model.fields,help:intrastat_product.field_intrastat_product_computation_line__suppl_unit_qty
 #: model:ir.model.fields,help:intrastat_product.field_intrastat_product_declaration_line__suppl_unit_qty
+#, fuzzy
 msgid "Supplementary Units Quantity"
-msgstr ""
+msgstr "Cantidade de unidades suplementarias"
 
 #. module: intrastat_product
 #: model:intrastat.transaction,description:intrastat_product.intrastat_transaction_32
+#, fuzzy
 msgid ""
 "Supply for sale on approval or after trial (including call-off and "
 "consignment stock)"
 msgstr ""
+"Subministración para a venda tras a aprobación ou despois da proba "
+"(incluídas as existencias a demanda e en consignación)"
 
 #. module: intrastat_product
 #: model:ir.model.fields,help:intrastat_product.field_intrastat_product_computation_line__company_country_code
 #: model:ir.model.fields,help:intrastat_product.field_intrastat_product_declaration__company_country_code
 #: model:ir.model.fields,help:intrastat_product.field_intrastat_product_declaration_line__company_country_code
+#, fuzzy
 msgid ""
 "The ISO country code in two chars. \n"
 "You can use this field for quick search."
 msgstr ""
+"O código ISO do país en dous caracteres.\n"
+"Pode utilizar este campo para unha busca rápida."
 
 #. module: intrastat_product
 #. odoo-python
 #: code:addons/intrastat_product/models/intrastat_product_declaration.py:0
+#, fuzzy
 msgid "The VAT number is not set for the partner '%s'."
-msgstr ""
+msgstr "O NIF non está establecido para '%s'."
 
 #. module: intrastat_product
 #. odoo-python
 #: code:addons/intrastat_product/models/intrastat_product_declaration.py:0
+#, fuzzy
 msgid "The declaration Action has been set to <em>nihil</em>."
-msgstr ""
+msgstr "A acción da declaración estableceuse en <em>nihil</em>."
 
 #. module: intrastat_product
 #. odoo-python
 #: code:addons/intrastat_product/models/intrastat_product_declaration.py:0
+#, fuzzy
 msgid ""
 "The default Incoterm of the Company is not set, please configure it first."
 msgstr ""
+"O Incoterm predeterminado da empresa non está configurado; configúreo "
+"primeiro."
 
 #. module: intrastat_product
 #. odoo-python
 #: code:addons/intrastat_product/models/intrastat_product_declaration.py:0
+#, fuzzy
 msgid ""
 "The default Intrastat Transport Mode of the Company is not set, please "
 "configure it first."
 msgstr ""
+"O modo de transporte de Intrastat predeterminado da empresa non está "
+"configurado; configúreo primeiro."
 
 #. module: intrastat_product
 #: model:ir.model.fields,help:intrastat_product.field_account_move_intrastat_line__quantity
+#, fuzzy
 msgid ""
 "The optional quantity expressed by this line, eg: number of product sold. "
 "The quantity is not a legal requirement but is very useful for some reports."
 msgstr ""
+"A cantidade opcional expresada neste apunte, por exemplo: número de produtos "
+"vendidos. Esta cantidade non supón un requisito legal pero é útil para "
+"algúns informes."
 
 #. module: intrastat_product
 #. odoo-python
 #: code:addons/intrastat_product/models/intrastat_product_declaration.py:0
+#, fuzzy
 msgid ""
 "The source/destination country is <em>%s</em> which is not part of the "
 "European Union"
 msgstr ""
+"O país de orixe/destino é <em>%s</em>, que non forma parte da Unión Europea"
 
 #. module: intrastat_product
 #: model:ir.model.fields,help:intrastat_product.field_sale_order__intrastat_transport_id
+#, fuzzy
 msgid "This information is used in Intrastat reports"
-msgstr ""
+msgstr "Esta información utilízase nos informes de Intrastat"
 
 #. module: intrastat_product
 #: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_declaration__total_amount
+#, fuzzy
 msgid "Total Fiscal Amount"
-msgstr ""
+msgstr "Importe fiscal total"
 
 #. module: intrastat_product
 #: model:ir.model.fields,help:intrastat_product.field_intrastat_product_declaration__total_amount
+#, fuzzy
 msgid "Total fiscal amount in company currency of the declaration."
-msgstr ""
+msgstr "Importe fiscal total da declaración na moeda da empresa."
 
 #. module: intrastat_product
 #: model_terms:ir.ui.view,arch_db:intrastat_product.intrastat_product_computation_line_view_form
+#, fuzzy
 msgid "Transaction"
-msgstr ""
+msgstr "Transacción"
 
 #. module: intrastat_product
 #: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_computation_line__transaction_code
 #: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_declaration_line__transaction_code
+#, fuzzy
 msgid "Transaction Code"
-msgstr ""
+msgstr "Código de transacción"
 
 #. module: intrastat_product
 #: model:ir.model.fields,field_description:intrastat_product.field_account_move_intrastat_line__transaction_suppl_unit_qty
+#, fuzzy
 msgid "Transaction Suppl Unit Qty"
-msgstr ""
+msgstr "Cantidade de unidades suplementarias da transacción"
 
 #. module: intrastat_product
 #: model:ir.actions.act_window,name:intrastat_product.intrastat_transaction_action
 #: model:ir.ui.menu,name:intrastat_product.intrastat_transaction_menu
+#, fuzzy
 msgid "Transaction Types"
-msgstr ""
+msgstr "Tipos de transacción"
 
 #. module: intrastat_product
 #: model:ir.model.fields,field_description:intrastat_product.field_account_move_intrastat_line__transaction_weight
+#, fuzzy
 msgid "Transaction Weight"
-msgstr ""
+msgstr "Peso da transacción"
 
 #. module: intrastat_product
 #: model:ir.model.fields,help:intrastat_product.field_account_move_intrastat_line__transaction_suppl_unit_qty
+#, fuzzy
 msgid "Transaction quantity in Intrastat Supplementary Unit"
-msgstr ""
+msgstr "Cantidade de transaccións na unidade suplementaria de Intrastat"
 
 #. module: intrastat_product
 #: model:ir.model.fields,help:intrastat_product.field_account_move_intrastat_line__transaction_weight
+#, fuzzy
 msgid "Transaction weight in Kg: Quantity x Product Weight"
-msgstr ""
+msgstr "Peso da transacción en kg: cantidade x peso do produto"
 
 #. module: intrastat_product
 #: model_terms:ir.ui.view,arch_db:intrastat_product.intrastat_product_declaration_view_form
+#, fuzzy
 msgid "Transactions"
-msgstr ""
+msgstr "Transaccións"
 
 #. module: intrastat_product
 #: model:intrastat.transaction,description:intrastat_product.intrastat_transaction_52
+#, fuzzy
 msgid ""
 "Transactions following processing under contract (not involving change of "
 "ownership). Goods not returning to the initial Member State/country of "
 "export."
 msgstr ""
+"Operacións posteriores ao perfeccionamento baixo contrato (non se traspasa a "
+"propiedade ao contratista): mercadorías que non regresan ao Estado membro de "
+"expedición."
 
 #. module: intrastat_product
 #: model:intrastat.transaction,description:intrastat_product.intrastat_transaction_51
+#, fuzzy
 msgid ""
 "Transactions following processing under contract (not involving change of "
 "ownership). Goods returning to the initial Member State/country of export."
 msgstr ""
+"Operacións posteriores ao perfeccionamento baixo contrato (non se traspasa a "
+"propiedade ao contratista): mercadorías que regresan ao Estado membro de "
+"expedición."
 
 #. module: intrastat_product
 #: model:intrastat.transaction,description:intrastat_product.intrastat_transaction_80
+#, fuzzy
 msgid ""
 "Transactions involving the supply of building materials and technical "
 "equipment under a general construction or civil engineering contract for "
 "which no separate invoicing of the goods is required and an invoice for the "
 "total contract is issued"
 msgstr ""
+"Operacións de subministración de materiais de construción e equipos técnicos "
+"no marco dun contrato xeral de construción ou enxeñaría civil para as que "
+"non se esixe unha facturación separada dos bens e se emite unha factura polo "
+"total do contrato"
 
 #. module: intrastat_product
 #: model:intrastat.transaction,description:intrastat_product.intrastat_transaction_34
+#, fuzzy
 msgid ""
 "Transactions involving transfer of ownership without financial compensation"
-msgstr ""
+msgstr "Transaccións de transferencia de propiedade sen compensación económica"
 
 #. module: intrastat_product
 #: model:intrastat.transaction,description:intrastat_product.intrastat_transaction_41
+#, fuzzy
 msgid ""
 "Transactions with a view to processing under contract (no change of "
 "ownership). Goods expected to return to the initial Member State/country of "
 "export"
 msgstr ""
+"Transaccións con vistas á transformación baixo contrato (sen cambio de "
+"propiedade). Mercadorías destinadas a regresar ao Estado membro/país de "
+"exportación inicial"
 
 #. module: intrastat_product
 #: model:intrastat.transaction,description:intrastat_product.intrastat_transaction_42
+#, fuzzy
 msgid ""
 "Transactions with a view to processing under contract (no change of "
 "ownership). Goods not expected to return to the initial Member State/country"
 " of export"
 msgstr ""
+"Transaccións con vistas á transformación baixo contrato (sen cambio de "
+"propiedade). Mercadorías das que non se prevé que regresen ao Estado membro/"
+"país de exportación inicial"
 
 #. module: intrastat_product
 #. odoo-python
@@ -1497,66 +1814,79 @@ msgstr ""
 #: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_computation_line__transport_id
 #: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_declaration_line__transport_id
 #: model:ir.model.fields,field_description:intrastat_product.field_sale_order__intrastat_transport_id
+#, fuzzy
 msgid "Transport Mode"
-msgstr ""
+msgstr "Modo de transporte"
 
 #. module: intrastat_product
 #. odoo-python
 #: code:addons/intrastat_product/report/intrastat_product_report_xls.py:0
+#, fuzzy
 msgid "Transport Mode Code"
-msgstr ""
+msgstr "Código de modo de transporte"
 
 #. module: intrastat_product
 #: model:ir.actions.act_window,name:intrastat_product.intrastat_transport_action
 #: model:ir.ui.menu,name:intrastat_product.intrastat_transport_menu
+#, fuzzy
 msgid "Transport Modes"
-msgstr ""
+msgstr "Modos de transporte"
 
 #. module: intrastat_product
 #: model:intrastat.transaction,description:intrastat_product.intrastat_transaction_72
+#, fuzzy
 msgid ""
 "Transportation of goods from one Member State to another Member State to "
 "place the goods under the export procedure"
 msgstr ""
+"Transporte de mercadorías dun Estado membro a outro para incluílas no réxime "
+"de exportación"
 
 #. module: intrastat_product
 #: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_computation_line__declaration_type
 #: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_declaration__declaration_type
 #: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_declaration_line__declaration_type
 #: model_terms:ir.ui.view,arch_db:intrastat_product.intrastat_product_declaration_view_search
+#, fuzzy
 msgid "Type"
-msgstr ""
+msgstr "Tipo"
 
 #. module: intrastat_product
 #: model:ir.model.fields,help:intrastat_product.field_intrastat_product_declaration__activity_exception_decoration
+#, fuzzy
 msgid "Type of the exception activity on record."
-msgstr ""
+msgstr "Tipo de actividade de excepción no rexistro."
 
 #. module: intrastat_product
 #: model_terms:ir.ui.view,arch_db:intrastat_product.report_invoice_document_intrastat_product
+#, fuzzy
 msgid "Unit Weight"
-msgstr ""
+msgstr "Peso unitario"
 
 #. module: intrastat_product
 #: model:ir.model.fields,help:intrastat_product.field_intrastat_product_declaration__revision
+#, fuzzy
 msgid "Used to keep track of changes"
-msgstr ""
+msgstr "Utilízase para rastrexar os cambios"
 
 #. module: intrastat_product
 #. odoo-python
 #: code:addons/intrastat_product/report/intrastat_product_report_xls.py:0
+#, fuzzy
 msgid "VAT"
-msgstr ""
+msgstr "NIF"
 
 #. module: intrastat_product
 #: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_computation_line__vat
 #: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_declaration_line__vat
+#, fuzzy
 msgid "VAT Number"
-msgstr ""
+msgstr "NIF"
 
 #. module: intrastat_product
 #. odoo-python
 #: code:addons/intrastat_product/models/intrastat_product_declaration.py:0
+#, fuzzy
 msgid ""
 "VAT number is <em>%(vat)s</em>. If this partner is from Northern Ireland, "
 "his VAT number should be updated to his new VAT number starting with "
@@ -1564,21 +1894,29 @@ msgid ""
 "the fiscal position was wrong on the invoice (the fiscal position was "
 "<i>%(fiscal_position)s</i>)."
 msgstr ""
+"O número de IVE é <em>%(vat)s</em>. Se este socio é de Irlanda do Norte, o "
+"seu número de IVE debe actualizarse ao seu novo número de IVE que comeza por "
+"<em>XI</em> despois do Brexit. Se este socio é de Gran Bretaña, é posible "
+"que a posición fiscal sexa incorrecta na factura (a posición fiscal era <i>%"
+"(fiscal_position)s</i>)."
 
 #. module: intrastat_product
 #: model:ir.model,name:intrastat_product.model_stock_warehouse
+#, fuzzy
 msgid "Warehouse"
-msgstr ""
+msgstr "Almacén"
 
 #. module: intrastat_product
 #: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_declaration__website_message_ids
+#, fuzzy
 msgid "Website Messages"
-msgstr ""
+msgstr "Mensaxes do sitio web"
 
 #. module: intrastat_product
 #: model:ir.model.fields,help:intrastat_product.field_intrastat_product_declaration__website_message_ids
+#, fuzzy
 msgid "Website communication history"
-msgstr ""
+msgstr "Historial de comunicación do sitio web"
 
 #. module: intrastat_product
 #. odoo-python
@@ -1586,68 +1924,80 @@ msgstr ""
 #: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_computation_line__weight
 #: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_declaration_line__weight
 #: model_terms:ir.ui.view,arch_db:intrastat_product.report_invoice_document_intrastat_product
+#, fuzzy
 msgid "Weight"
-msgstr ""
+msgstr "Peso"
 
 #. module: intrastat_product
 #: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_declaration__xml_attachment_id
+#, fuzzy
 msgid "XML Attachment"
-msgstr ""
+msgstr "Anexo XML"
 
 #. module: intrastat_product
 #: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_declaration__xml_attachment_datas
+#, fuzzy
 msgid "XML Export"
-msgstr ""
+msgstr "Exportar a XML"
 
 #. module: intrastat_product
 #: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_declaration__xml_attachment_name
+#, fuzzy
 msgid "XML Filename"
-msgstr ""
+msgstr "Nome de ficheiro XML"
 
 #. module: intrastat_product
 #: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_declaration__year
+#, fuzzy
 msgid "Year"
-msgstr ""
+msgstr "Ano"
 
 #. module: intrastat_product
 #: model:ir.model.fields,help:intrastat_product.field_intrastat_product_declaration__year_month
+#, fuzzy
 msgid "Year and month of the declaration."
-msgstr ""
+msgstr "Ano e mes da declaración."
 
 #. module: intrastat_product
 #. odoo-python
 #: code:addons/intrastat_product/models/intrastat_product_declaration.py:0
+#, fuzzy
 msgid "You must set the country on company '%s'."
-msgstr ""
+msgstr "Debe establecer o país na empresa '%s'."
 
 #. module: intrastat_product
 #. odoo-python
 #: code:addons/intrastat_product/report/intrastat_product_report_xls.py:0
+#, fuzzy
 msgid "comput."
-msgstr ""
+msgstr "informát."
 
 #. module: intrastat_product
 #. odoo-python
 #: code:addons/intrastat_product/report/intrastat_product_report_xls.py:0
+#, fuzzy
 msgid "decl."
-msgstr ""
+msgstr "decl."
 
 #. module: intrastat_product
 #. odoo-python
 #: code:addons/intrastat_product/report/intrastat_product_report_xls.py:0
+#, fuzzy
 msgid "for period %s"
-msgstr ""
+msgstr "para o período %s"
 
 #. module: intrastat_product
 #. odoo-python
 #: code:addons/intrastat_product/models/intrastat_product_declaration.py:0
+#, fuzzy
 msgid "intrastat-%(year_month)s-%(declaration_type)s%(draft)s"
-msgstr ""
+msgstr "Intrastat-%(year_month)s-%(declaration_type)s%(draft)s"
 
 #. module: intrastat_product
 #: model_terms:ir.ui.view,arch_db:intrastat_product.intrastat_product_computation_line_view_form
+#, fuzzy
 msgid "kg"
-msgstr ""
+msgstr "kg"
 
 #. module: intrastat_product
 #: model:ir.actions.report,print_report_name:intrastat_product.intrastat_product_xlsx_report
@@ -1657,5 +2007,6 @@ msgstr ""
 #. module: intrastat_product
 #. odoo-python
 #: code:addons/intrastat_product/models/intrastat_product_declaration.py:0
+#, fuzzy
 msgid "partner [%s]"
-msgstr ""
+msgstr "contacto [%s]"

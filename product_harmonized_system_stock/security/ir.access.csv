@@ -1,0 +1,2 @@
+id,name,model_id,group_id/id,operation,domain
+access_hs_code_group_stock_manager,Full access on hs.code to Stock Manager group,hs.code,stock.group_stock_manager,crud,

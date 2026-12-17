@@ -12,7 +12,7 @@
     "maintainers": ["alexis-via", "luc-demeyer"],
     "website": "https://github.com/OCA/intrastat-extrastat",
     "depends": ["product_harmonized_system", "stock"],
-    "data": ["views/hs_code_menu.xml"],
+    "data": ["security/ir.access.csv", "views/hs_code_menu.xml"],
     "installable": True,
     "auto_install": True,
 }

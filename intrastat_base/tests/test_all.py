@@ -113,3 +113,20 @@ class TestIntrastatBase(IntrastatCommon):
             data_fp = self.chart_template_obj._get_account_fiscal_position("test")
         self.assertIn("test_fiscal_position_template", data_fp)
         self.assertEqual(data_fp["test_fiscal_position_template"]["intrastat"], "no")
+
+    @patch.object(
+        AccountChartTemplate, "_get_chart_template_mapping", _get_chart_template_mapping
+    )
+    def test_chart_template_fiscal_position_keep_intrastat(self):
+        csv_data = (
+            '"id","name","intrastat"\n'
+            '"test_fp_b2b","Intra-EU B2B","b2b"\n'
+            '"test_fp_empty","Domestic",""\n'
+        )
+        with patch(
+            "odoo.addons.account.models.chart_template.file_open",
+            side_effect=lambda *args: io.StringIO(csv_data),
+        ):
+            data_fp = self.chart_template_obj._get_account_fiscal_position("test")
+        self.assertEqual(data_fp["test_fp_b2b"]["intrastat"], "b2b")
+        self.assertEqual(data_fp["test_fp_empty"]["intrastat"], "no")

@@ -41,17 +41,17 @@ class ResCompany(models.Model):
     @api.model
     def _intrastat_arrivals(self):
         return [
-            ("exempt", "Exempt"),
-            ("standard", "Standard"),
-            ("extended", "Extended"),
+            ("exempt", self.env._("Exempt")),
+            ("standard", self.env._("Standard")),
+            ("extended", self.env._("Extended")),
         ]
 
     @api.model
     def _intrastat_dispatches(self):
         return [
-            ("exempt", "Exempt"),
-            ("standard", "Standard"),
-            ("extended", "Extended"),
+            ("exempt", self.env._("Exempt")),
+            ("standard", self.env._("Standard")),
+            ("extended", self.env._("Extended")),
         ]
 
     @api.depends("intrastat_arrivals", "intrastat_dispatches")

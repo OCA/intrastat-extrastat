@@ -12,10 +12,9 @@ class AccountChartTemplate(models.AbstractModel):
     def _get_account_fiscal_position(self, template_code):
         """Define the appropriate value (intrastat=no) as the default value, for
         example when defining a chart of accounts in a company.
-        If specific values need to be defined for a chart of accounts, it will be
-        necessary to use the _get_fiscal_position() method, as is done in
-        l10n_es_intrastat_report.
+        A value defined in the data of the chart of accounts is kept.
         """
         res = super()._get_account_fiscal_position(template_code=template_code)
-        [v.update({"intrastat": "no"}) for v in res.values()]
+        for vals in res.values():
+            vals["intrastat"] = vals.get("intrastat") or "no"
         return res
